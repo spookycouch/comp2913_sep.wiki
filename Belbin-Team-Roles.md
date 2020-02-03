@@ -14,9 +14,10 @@ Artyom: CH, ME
   - prone to offloading personal work (CH)
   - needs clear goals (ME)
 
-Sizwe: CF, CW
+Sizwe: CF, CW, CH
   + painstaking (CF)
   - needs motivation (CW)
+  - controlling (CH)
 
 Sam: CW, CF, RI
   + enthusiastic (RI)
