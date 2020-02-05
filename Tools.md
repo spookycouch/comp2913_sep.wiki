@@ -1,12 +1,12 @@
 <h1>Tools used in the development</h1> 
 
 <ul>
-<li>Coding environment/editors: Vs Code</li>
-<li>Deployment: https://www.heroku.com/</li>
-<li>Relational Database Manegement System: PHPMyAdmin?</li>
-<li>Wireframe Modeling: Mockflow</li>
-<li>Testing: ??</li>
-<li>Server: ??</li>
-<li>Mobile/desktop development: android studio??</li>
+<li><b>Coding environment/editors:</b> Vs Code</li>
+<li><b>Deployment:</b> https://www.heroku.com/</li>
+<li><b>Relational Database Manegement System:</b> PHPMyAdmin?</li>
+<li><b>Wireframe Modeling:</b> Mockflow</li>
+<li><b>Testing:</b> ??</li>
+<li><b>Server:</b> ??</li>
+<li><b>Mobile/desktop development:</b> android studio??</li>
 </ul>
 
