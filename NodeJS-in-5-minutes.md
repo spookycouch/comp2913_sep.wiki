@@ -62,3 +62,42 @@ app.post('/page1', function (req, res) {
     let key1 = req.body.key1;
 });
 ```
+
+<h2>3. App Structure</h2>
+The main app structure is the follow
+<ul>
+<li><b>/src</b>: this directory contains all the css, js, and images</li>
+<li><b>/modules</b>: this directory contains all the .js classes representing functional and logical components</li>
+<li><b>/views</b>: this page will contain the HTML templates explained above, but ALL the files will need to have the .ejs file extention</li>
+</ul>
+
+<h3>Creating a module</h3>
+We first create a new js file within the `/modules` folder. 
+We can the define attributes and functions which will be accessed from the outside.
+
+```
+exports.attributeString = "";
+
+exports.functionName = function(param1, param2){
+  // code
+  return anyResult;'
+};
+```
+
+The `exports` prefix is necessary to define our attribute's scope.
+
+<h3>Implementing our module</h3>
+Now that we have all set, our beautiful (i.e.) `animals` module is good to go.
+We include it in our `app.js` or any other script:
+
+```
+var animals = require('./modules/animals.js');
+```
+
+Easy as pie. Just like we have defined with `exports` all the methods and attributes, we recall all those properties:
+
+```
+// Equivalent of print() to the server's console
+console.log(animals.attributestring);
+let array = animals.functionName(param1, param2);
+```
