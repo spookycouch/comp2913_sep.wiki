@@ -5,11 +5,7 @@
 <li>Modules: NodeJS scaffolding technique as structure</li>
 </ul>
 <h2>1. EJS</h2>
-In order to render a dynamic webpage, we first focus on the way we are going to handle the application layer:
-<h3>
-
-
-app.get("/", function (req, res) {
+In order to render a dynamic webpage, we first focus on the way we are going to handle the application layer. Within a routing function:
 
     let data = module.getData();
 
@@ -18,5 +14,51 @@ app.get("/", function (req, res) {
     {
         data: data,
     });
+
+We now move on the html template. We assume that `data` is a dictionary which contains the key `description`. We therefore render the dynamic HTML section just like that:
+
+```
+<div>
+    <p class="text-center mb-5">Last update: <%= lastUpdate %></p>
+    <p class="text-center"><a href="/world-map" class="btn py-3 px-5">World map</a></p>
+</div>
+```
+
+<h2>2. Express.JS</h2>
+So, NodeJS has many different ways to handle routing (HTTP fwd requests), computing and rendering. Express.JS is one of me most common frameworks out there for that.
+We include the module and define the main app instance:
+
+```
+var express = require('express');
+var app = express();
+```
+
+It is then necessary to define some parsing rules, so that POST and GET requests will be handled correctly:
+
+```
+app.use(express.static('src'));
+app.set('view engine', 'ejs');
+
+app.use(bodyParser.json());
+app.use(bodyParser.urlencoded({
+  extended: true
+}));
+```
+
+We then define a routing function for the root page `"/"`:
+
+```
+app.get('/', function (req, res) {
+
+    //code
 });
-</h3>
+```
+
+If we want to handle POST requests and params:
+
+```
+app.post('/page1', function (req, res) {
+
+    let key1 = req.body.key1;
+});
+```
