@@ -87,7 +87,7 @@ exports.functionName = function(param1, param2){
 The `exports` prefix is necessary to define our attribute's scope.
 
 <h3>Implementing our module</h3>
-Now that we have all set, our beautiful (i.e.) `animals` module is good to go.
+Now that we have all set, our beautiful (i.e.) <b>animals</b> module is good to go.
 We include it in our `app.js` or any other script:
 
 ```
