@@ -1,0 +1,15 @@
+| Meeting | Artyom | Diego | Joe | Georgy | Sam | Sizwe | Comments 
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| 0 | P | P | P | P | P | P | - |
+| 1 | P | P | P | P | P | A | Sizwe: spontaneous meeting, too short notice |
+
+Week 1: 3/2/20
+*  decided on project
+*  discussed belbin roles, strengths/weaknesses
+*  Artyom (CH belbin type) assigned as Scrum Master
+*  discussed skill sets of each member
+
+Week 1: 5/2/20
+*  discussed technologies to be used
+*  discussed examples of other sports centre systems
+*  use case diagram for general sports centre system
