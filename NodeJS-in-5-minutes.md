@@ -152,3 +152,4 @@ myDBQuery().then(function(resultObject){
 .catch(function(error){
    throw error;
 });
+```
