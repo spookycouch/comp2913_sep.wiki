@@ -1,11 +1,12 @@
-Tools used in the development 
+<h1>Tools used in the development</h1> 
 
-+ Coding environment/editors: Vs Code
-+ Deployment: https://www.heroku.com/
-+ Relational Database Manegement System: PHPMyAdmin?
-+ Wireframe Modeling: Mockflow
-+ Testing: ??
-+ Server: ??
-+ Mobile/desktop development: android studio??
-
+<ul>
+<li>Coding environment/editors: Vs Code</li>
+<li>Deployment: https://www.heroku.com/</li>
+<li>Relational Database Manegement System: PHPMyAdmin?</li>
+<li>Wireframe Modeling: Mockflow</li>
+<li>Testing: ??</li>
+<li>Server: ??</li>
+<li>Mobile/desktop development: android studio??</li>
+</ul>
 
