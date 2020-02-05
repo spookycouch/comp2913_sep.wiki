@@ -1,30 +1,30 @@
+<h1>Node Package Manager (NPM)</h1>
+Install a package globally:
+
+```
+npm install request
+```
+
+Install a package locally in the app:
+
+```
+npm install --save request
+```
+
+Fix any install warning:
+
+```
+npm audit fix
+```
+
+
 <h1>Introduction: libraries, structure</h1>
 <ul>
 <li>Templating: EJS to render variables and dynamic elements</li>
 <li>Routing: Express.JS as routing engine for both REST API and Website Engine</li>
 <li>Modules: NodeJS scaffolding technique as structure</li>
 </ul>
-<h2>1. EJS</h2>
-In order to render a dynamic webpage, we first focus on the way we are going to handle the application layer. Within a routing function:
-
-    let data = module.getData();
-
-    // Render
-    res.render(path.join(__dirname + '/views/index.ejs'),
-    {
-        data: data,
-    });
-
-We now move on the html template. We assume that `data` is a dictionary which contains the key `description`. We therefore render the dynamic HTML section just like that:
-
-```
-<div>
-    <p class="text-center mb-5">Last update: <%= lastUpdate %></p>
-    <p class="text-center"><a href="/world-map" class="btn py-3 px-5">World map</a></p>
-</div>
-```
-
-<h2>2. Express.JS</h2>
+<h2>1. Express.JS</h2>
 So, NodeJS has many different ways to handle routing (HTTP fwd requests), computing and rendering. Express.JS is one of me most common frameworks out there for that.
 We include the module and define the main app instance:
 
@@ -63,7 +63,7 @@ app.post('/page1', function (req, res) {
 });
 ```
 
-<h2>3. App Structure</h2>
+<h2>2. App Structure</h2>
 The main app structure is the follow
 <ul>
 <li><b>/src</b>: this directory contains all the css, js, and images</li>
@@ -100,4 +100,24 @@ Easy as pie. Just like we have defined with `exports` all the methods and attrib
 // Equivalent of print() to the server's console
 console.log(animals.attributestring);
 let array = animals.functionName(param1, param2);
+```
+
+<h2>3. EJS</h2>
+In order to render a dynamic webpage, we first focus on the way we are going to handle the application layer. Within a routing function:
+
+    let data = module.getData();
+
+    // Render
+    res.render(path.join(__dirname + '/views/index.ejs'),
+    {
+        data: data,
+    });
+
+We now move on the html template. We assume that `data` is a dictionary which contains the key `description`. We therefore render the dynamic HTML section just like that:
+
+```
+<div>
+    <p class="text-center mb-5">Last update: <%= lastUpdate %></p>
+    <p class="text-center"><a href="/world-map" class="btn py-3 px-5">World map</a></p>
+</div>
 ```
