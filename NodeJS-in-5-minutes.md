@@ -125,7 +125,7 @@ We now move on the html template. We assume that `data` is a dictionary which co
 </div>
 ```
 
-<h2>Promises</h2>
+<h2>4. Promises</h2>
 Promises is the new "callback". We may need to wait for a async function. We wrap any async piece of code in the following function:
 
 ```
