@@ -1,4 +1,11 @@
 <h1>Tools used in the development</h1> 
+<h2>Operating system requirements</h2>
+<ul>
+<li><b>WinZozz</b>: https://medium.com/@github.gkarthiks/how-to-install-nodejs-and-npm-in-non-admin-access-windows-machines-102fd461b54c
+</li>
+<li><b>WinZozz</b>: https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/
+</li>
+</ul>
 
 <ul>
 <li><b>Coding environment/editors:</b> Vs Code</li>
@@ -9,7 +16,7 @@
 <li><b>Wireframe Modeling:</b> Mockflow</li>
 <li><b>Testing:</b> ??</li>
 <li><b>Server:</b> ??</li>
-<li><b>Mobile/desktop development:</b> android studio??</li>
-<li><b>Payment System:</b> Stripe https://stripe.com/gb  Paypal - Node.JS</li>
+<li><b>Mobile/desktop development:</b>Android Studio / VS Code + Flutter SDK</li>
+<li><b>Payment System:</b> Stripe SDK https://stripe.com/gbPaypal - Node.JS</li>
 </ul>
 
