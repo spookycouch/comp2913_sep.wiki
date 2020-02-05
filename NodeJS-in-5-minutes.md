@@ -124,3 +124,31 @@ We now move on the html template. We assume that `data` is a dictionary which co
     <p class="text-center"><a href="/world-map" class="btn py-3 px-5">World map</a></p>
 </div>
 ```
+
+<h2>Promises</h2>
+Promises is the new "callback". We may need to wait for a async function. We wrap any async piece of code in the following function:
+
+```
+function myDBQuery(){
+  return new Promise(function(resolve, reject) {
+   let result = asynchFunction();
+
+   // Return the error
+   if(result == null) 
+      reject("Error encountered"); // throw equivalent
+
+   // Return the result
+   else resolve(result); // return equivalent
+  }
+}
+```
+
+In the script calling our async function we need to WAIT and then continue:
+
+```
+myDBQuery().then(function(resultObject){
+   res.render(...); 
+})
+.catch(function(error){
+   throw error;
+});
