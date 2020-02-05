@@ -1,11 +1,11 @@
 Tools used in the development 
 
-Coding environment/editors: Vs Code
-Deployment: https://www.heroku.com/
-Relational Database Manegement System: ??
-Wireframe Modeling: Mockflow
-Testing: ??
-Server: ??
-Mobile/desktop development: android studio??
++ Coding environment/editors: Vs Code
++ Deployment: https://www.heroku.com/
++ Relational Database Manegement System: ??
++ Wireframe Modeling: Mockflow
++ Testing: ??
++ Server: ??
++ Mobile/desktop development: android studio??
 
 
