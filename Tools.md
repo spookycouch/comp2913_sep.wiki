@@ -8,6 +8,6 @@
 <li><b>Testing:</b> ??</li>
 <li><b>Server:</b> ??</li>
 <li><b>Mobile/desktop development:</b> android studio??</li>
-<li><b>Payment System:</b>Stripe https://stripe.com/gb  Paypal - Node.JS</li>
+<li><b>Payment System:</b> Stripe https://stripe.com/gb  Paypal - Node.JS</li>
 </ul>
 
