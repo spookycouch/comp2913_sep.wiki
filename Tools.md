@@ -3,7 +3,7 @@
 <ul>
 <li><b>WinZozz</b>: https://medium.com/@github.gkarthiks/how-to-install-nodejs-and-npm-in-non-admin-access-windows-machines-102fd461b54c
 </li>
-<li><b>WinZozz</b>: https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/
+<li><b>Ubuntu</b>: https://tecadmin.net/install-latest-nodejs-npm-on-ubuntu/
 </li>
 </ul>
 
