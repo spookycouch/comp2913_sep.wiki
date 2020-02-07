@@ -15,7 +15,6 @@
 <li><b>Database Language:</b> MySQL v5.7.2.1</li>
 <li><b>Wireframe Modeling:</b> Mockflow</li>
 <li><b>Testing:</b> Mocha.JS testing framework https://mochajs.org/</li>
-<li><b>Server:</b> ??</li>
 <li><b>Mobile/desktop development:</b>Android Studio / VS Code + Flutter SDK</li>
 <li><b>Payment System:</b> Stripe SDK https://stripe.com/gbPaypal - Node.JS</li>
 </ul>
