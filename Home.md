@@ -1,6 +1,10 @@
 The Team
 *  [Belbin Team Roles](Belbin Team Roles)
 
+Team Scrum Board
+* https://trello.com/b/ddKnXNN8/sweng-scrumboard
+* [Scrum Board History](Scrum Board History)
+
 Phases
 *  [Iteration 0: Concept Phase](Concept Phase)
 
