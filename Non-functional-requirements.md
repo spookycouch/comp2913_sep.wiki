@@ -5,6 +5,7 @@
 | Non-functional Requirement | UI Component |
 | ------ | ------ |
 | Display images of activities and facilities | customer |
+| Fast load times for pages within web/mobile app | customer, employee |
 | Display pricing list for activities and facilities | customer, employee | 
 | Good security for user accounts and data | customer, employee |
 | Provide a responsive, mobile-friendly user interface | customer |
