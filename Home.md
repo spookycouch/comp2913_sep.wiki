@@ -7,6 +7,7 @@ Team Scrum Board
 
 Phases
 *  [Iteration 0: Concept Phase](Concept Phase)
+*  [Iteration 1: Inception Phase](Inception Phase)
 
 Meetings
 *  [Minutes](Meeting Minutes)
