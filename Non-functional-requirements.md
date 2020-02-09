@@ -10,4 +10,8 @@
 | Provide a responsive, mobile-friendly user interface | customer |
 | Address issue of accessibility (colour & font choices, etc) | everyone |
 | Secure Payments | customer, employee |
+| Scalable, with the capacity to grow | - |
+| Handle traffic for hundreds of people accessing at once | everyone | 
+| Ethical, no information should be shared without consent | everyone | 
+  
 </ul>
