@@ -8,6 +8,7 @@
 | Display pricing list for activities and facilities | customer, employee | 
 | Good security for user accounts and data | customer, employee |
 | Provide a responsive, mobile-friendly user interface | customer |
+| Provide a consistent user interface between web pages and mobile app | customer, employee | 
 | Address issue of accessibility (colour & font choices, etc) | everyone |
 | Secure Payments | customer, employee |
 | Scalable, with the capacity to grow | - |
