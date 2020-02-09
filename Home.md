@@ -6,6 +6,8 @@ Team Scrum Board
 * [Scrum Board History](Scrum Board History)
 
 Phases
+
+![image](uploads/82cc7f2829a8e3f2ef8eca8bd5cc9d73/image.png)
 *  [Iteration 0: Concept Phase](Concept Phase)
 *  [Iteration 1: Inception Phase](Inception Phase)
 
