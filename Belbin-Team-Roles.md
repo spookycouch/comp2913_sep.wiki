@@ -28,4 +28,4 @@ Sam: CW, CF, RI
 Diego: SH, SP
   * {+ flexible, versatile, overcome challenges (SH) +}
   * {+ single minded, self starting (SP) +}
-  * {- works quicker as an individual -}
+  * {- works quicker as an individual (SP) -}
