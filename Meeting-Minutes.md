@@ -18,3 +18,5 @@ Meeting 1: Week 1, 5/2/20, 1300-1500hrs
 Meeting 2: Week 2, 11/2/20, 1400-1500
 * Laidlaw meeting room booked by Artyom
 * use SCRUM and stand up to increase speed of meeting haha
+* created web sitemap and discord server for communication 
+* set modules to be constructed in phase 2
