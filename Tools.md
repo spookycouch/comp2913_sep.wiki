@@ -17,6 +17,7 @@
 <li><b>Testing:</b> Mocha.JS testing framework https://mochajs.org/</li>
 <li><b>Mobile/desktop development:</b>Android Studio / VS Code + Flutter SDK</li>
 <li><b>Payment System:</b> Stripe SDK https://stripe.com/gbPaypal - Node.JS</li>
-<li><b>Back end;</b> Node.js</li>
+<li><b>Back end:</b> Node.js</li>
+<li><b>Styling:</b> SASS with BEM naming convention</li>
 </ul>
 
