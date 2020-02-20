@@ -2,6 +2,7 @@
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
 | 0 | P | P | P | P | P | P | - |
 | 1 | P | P | P | P | P | A | Sizwe: spontaneous meeting, too short notice |
+| 2 | P | P | P | P | P | P | - |
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
 *  Laidlaw meeting room booked by Artyom
