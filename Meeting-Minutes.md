@@ -3,6 +3,8 @@
 | 0 | P | P | P | P | P | P | - |
 | 1 | P | P | P | P | P | A | Sizwe: spontaneous meeting, too short notice |
 | 2 | P | P | P | P | P | P | - |
+| 3 | P | P | P | P | P | A | - |
+| 4 | P | P | P | P | P | P | - |
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
 *  Laidlaw meeting room booked by Artyom
@@ -21,3 +23,11 @@ Meeting 2: Week 2, 11/2/20, 1400-1500
 * use SCRUM and stand up to increase speed of meeting haha
 * created web sitemap and discord server for communication 
 * set modules to be constructed in phase 2
+
+Meeting 3: Week 4, 28/2/20, 1015-1045
+* Met with Amy to discuss progress
+* Project seems to be on track, phase 2 nearing completion
+
+Meeting 4: Week 5, 3/3/20, 1400-1500
+* Merging the web app, server and master branches on git
+* Updating scrum board for phase 3
