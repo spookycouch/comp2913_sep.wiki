@@ -4,6 +4,7 @@
 <h1>1. User</h1>
 
 <h3>Login (POST/JSON)</h3>
+
 ```
 curl --header "Content-Type: application/json" \
   --request POST \
@@ -12,6 +13,7 @@ curl --header "Content-Type: application/json" \
 ```
 
 <h3>Register (POST/JSON)</h3>
+
 ```
 curl --header "Content-Type: application/json" \
   --request POST \
