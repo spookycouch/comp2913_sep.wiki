@@ -1,4 +1,4 @@
-![3riv1y](uploads/255e5e77db5fea0c5a0c536e4d6c8d17/3riv1y.jpg)
+<img width="500px" src="https://gitlab.com/joejeffcock/comp2913_sep/-/wikis/uploads/255e5e77db5fea0c5a0c536e4d6c8d17/3riv1y.jpg" />
 
 
 <h2>1. Login</h2>
