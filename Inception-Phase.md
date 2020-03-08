@@ -1,4 +1,4 @@
-**Design**
+## Design
 
 A full requirements investigation was performed across the team, the findings from this process can be found below.
 
