@@ -4,3 +4,6 @@ https://trello.com/b/ddKnXNN8/sweng-scrumboard
 
 as of 24/02/2020
 ![image](uploads/03317e1d973e21bc0cfa1b0bd3495410/image.png)
+
+as of 08/03/2020
+![image](uploads/136373719b35d63595fbe4b7b4f191f3/image.png)
