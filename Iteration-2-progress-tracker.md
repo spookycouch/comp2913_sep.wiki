@@ -31,7 +31,7 @@
 [ ] Frontend - <i>account-bookings.ejs</i>
 </li>
 <li>
-[] Backend - <i>user.getBookings(), user.cancelBooking()</i>
+[x] Backend - <i>user.getBookings(), user.cancelBooking()</i>
 </li>
 </ul>
 </li>
@@ -43,7 +43,7 @@
 [ ] Frontend - <i>account-payment.ejs</i>
 </li>
 <li>
-[] Backend - <i>user.getPayments() - user.addCard() - user.editCard() - user.deleteCard()</i>
+[ ] Backend - <i>user.getPayments() - user.addCard() - user.editCard() - user.deleteCard()</i>
 </li>
 </ul>
 </li>
@@ -55,7 +55,7 @@
 [ ] Frontend - <i>facilities.ejs</i>
 </li>
 <li>
-[] Backend - <i></i>
+[ ] Backend - <i></i>
 </li>
 </ul>
 </li>
@@ -67,7 +67,7 @@
 [ ] Frontend - <i></i>
 </li>
 <li>
-[] Backend - <i></i>
+[ ] Backend - <i></i>
 </li>
 </ul>
 </li>
