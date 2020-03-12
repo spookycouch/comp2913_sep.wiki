@@ -24,5 +24,52 @@
 </ul>
 </li>
 
+<!-- -->
+<li><b>/account/bookings</b>
+<ul>
+<li>
+[ ] Frontend - <i>account-bookings.ejs</i>
+</li>
+<li>
+[] Backend - <i></i>
+</li>
+</ul>
+</li>
+
+<!-- -->
+<li><b>/account/payment</b>
+<ul>
+<li>
+[ ] Frontend - <i>account-payment.ejs</i>
+</li>
+<li>
+[] Backend - <i></i>
+</li>
+</ul>
+</li>
+
+<!-- -->
+<li><b>/facilities</b>
+<ul>
+<li>
+[ ] Frontend - <i>facilities.ejs</i>
+</li>
+<li>
+[] Backend - <i></i>
+</li>
+</ul>
+</li>
+
+<!-- -->
+<li><b>book an activity</b>
+<ul>
+<li>
+[ ] Frontend - <i></i>
+</li>
+<li>
+[] Backend - <i></i>
+</li>
+</ul>
+</li>
 
 </ul>
