@@ -4,8 +4,8 @@
 | **0%**  | View timetable of specified facility on a range of time/days         | F    | 1, 2, 3      | 1        |
 | **0%**  | Pay for monthly or annual membership                                 | F    | 1, 2         | 1        |
 | **0%**  | Book and pay for an activity at a specified date and time            | F    | 1, 2         | 1        |
-| **0%**  | Cancel membership                                                    | F    | 1, 2         | 2        |
-| **0%**  | Cancel booking                                                       | F    | 1, 2         | 1        |
+| **50%**  | Cancel membership                                                    | F    | 1, 2         | 2        |
+| **50%**  | Cancel booking                                                       | F    | 1, 2         | 1        |
 | **0%**  | Display images of facilities                                         | NF   | 1            | 3        |
 | **0%**  | Display pricing list for facilities                                  | NF   | 1,2          | 3        |
 | **0%**  | Option to book regular sessions (weekly) at a discounted rate        | F    | 1, 2         | 3        |
@@ -20,7 +20,7 @@
 | **0%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
 | **0%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
 | **0%** | Display weekly usage graphically                                     | F    | 3            | 2        |
-| **0%** | Provide a responsive, mobile-friendly user interface                 | NF   | 1            | 2        |
+| **100%** | Provide a responsive, mobile-friendly user interface                 | NF   | 1            | 2        |
 | **0%** | Address issues of accessibility (colour & font choices, etc)         | NF   | 1, 2, 3      | 2        |
-| **0%** | Support usage by multiple clients simultaneously                     | F    | 1, 2, 3      | 3        |
-| **0%** | Configure facilities and activities                                  | F    | 3            | 1        |
+| **100%** | Support usage by multiple clients simultaneously                     | F    | 1, 2, 3      | 3        |
+| **80%** | Configure facilities and activities                                  | F    | 3            | 1        |
