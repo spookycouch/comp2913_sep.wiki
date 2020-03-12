@@ -31,7 +31,7 @@
 [ ] Frontend - <i>account-bookings.ejs</i>
 </li>
 <li>
-[] Backend - <i></i>
+[] Backend - <i>user.getBookings(), user.cancelBooking()</i>
 </li>
 </ul>
 </li>
@@ -43,7 +43,7 @@
 [ ] Frontend - <i>account-payment.ejs</i>
 </li>
 <li>
-[] Backend - <i></i>
+[] Backend - <i>user.getPayments()</i>
 </li>
 </ul>
 </li>
