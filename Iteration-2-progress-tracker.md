@@ -43,7 +43,7 @@
 [ ] Frontend - <i>account-payment.ejs</i>
 </li>
 <li>
-[] Backend - <i>user.getPayments()</i>
+[] Backend - <i>user.getPayments() - user.addCard() - user.editCard() - user.deleteCard()</i>
 </li>
 </ul>
 </li>
