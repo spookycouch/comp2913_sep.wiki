@@ -28,7 +28,7 @@
 <li><b>/account/bookings</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-bookings.ejs</i> <b>(Diego)</b>
+[x] Frontend - <i>account-bookings.ejs</i> <b>(Diego)</b> ⚠️
 </li>
 <li>
 [x] Backend - <i>user.getBookings(), user.cancelBooking()</i>
