@@ -4,7 +4,7 @@
 <li><b>/account/memberships</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-memberships.ejs</i>
+[ ] Frontend - <i>account-memberships.ejs</i> <b>(Diego)</b>
 </li>
 <li>
 [x] Backend - <i>user.cancelMembership(), user.getMemberships()</i>
@@ -28,7 +28,7 @@
 <li><b>/account/bookings</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-bookings.ejs</i>
+[ ] Frontend - <i>account-bookings.ejs</i> <b>(Diego)</b>
 </li>
 <li>
 [x] Backend - <i>user.getBookings(), user.cancelBooking()</i>
