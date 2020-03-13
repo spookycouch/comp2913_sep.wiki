@@ -52,7 +52,7 @@
 <li><b>/facilities</b>
 <ul>
 <li>
-[ ] Frontend - <i>facilities.ejs (Joe)</i>
+[x] Frontend - <i>facilities.ejs (Joe)</i>
 </li>
 <li>
 [ ] Backend - <i></i>
@@ -65,10 +65,10 @@
 <li><b>/activities</b>
 <ul>
 <li>
-[ ] Frontend - <i>activities.ejs (Joe)</i>
+[x] Frontend - <i>activities.ejs (Joe)</i>
 </li>
 <li>
-[ ] Backend - <i>api.js (Joe)</i>
+[x] Backend - <i>api.js (Joe)</i>
 </li>
 </ul>
 </li>
