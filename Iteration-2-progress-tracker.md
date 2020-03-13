@@ -52,13 +52,27 @@
 <li><b>/facilities</b>
 <ul>
 <li>
-[ ] Frontend - <i>facilities.ejs</i>
+[ ] Frontend - <i>facilities.ejs (Joe)</i>
 </li>
 <li>
 [ ] Backend - <i></i>
 </li>
 </ul>
 </li>
+
+
+<!-- -->
+<li><b>/activities</b>
+<ul>
+<li>
+[ ] Frontend - <i>activities.ejs (Joe)</i>
+</li>
+<li>
+[ ] Backend - <i>api.js (Joe)</i>
+</li>
+</ul>
+</li>
+
 
 <!-- -->
 <li><b>book an activity</b>
