@@ -15,9 +15,9 @@
 | **0%** | Store receipt, and display it on demand                              | F    | 1,2          | 1        |
 | **0%** | Print receipt (or generate a PDF)                                    | F    | 1,2          | 1        |
 | **0%** | Barcode or QR code on receipt, for validation                        | F    | 1, 2         | 3        |
-| **0%** | Support user accounts and user login                                 | F    | 1, 2, 3      | 2        |
+| **100%** | Support user accounts and user login                                 | F    | 1, 2, 3      | 2        |
 | **0%** | store user’s payment card details for quicker checkout               | F    | 1, 2         | 3        |
-| **0%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
+| **80%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
 | **0%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
 | **0%** | Display weekly usage graphically                                     | F    | 3            | 2        |
 | **100%** | Provide a responsive, mobile-friendly user interface                 | NF   | 1            | 2        |
