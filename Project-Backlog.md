@@ -21,6 +21,6 @@
 | **0%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
 | **0%** | Display weekly usage graphically                                     | F    | 3            | 2        |
 | **100%** | Provide a responsive, mobile-friendly user interface                 | NF   | 1            | 2        |
-| **0%** | Address issues of accessibility (colour & font choices, etc)         | NF   | 1, 2, 3      | 2        |
+| **50%** | Address issues of accessibility (colour & font choices, etc)         | NF   | 1, 2, 3      | 2        |
 | **100%** | Support usage by multiple clients simultaneously                     | F    | 1, 2, 3      | 3        |
 | **80%** | Configure facilities and activities                                  | F    | 3            | 1        |
