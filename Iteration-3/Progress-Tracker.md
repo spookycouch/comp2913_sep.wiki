@@ -23,6 +23,7 @@
 </li>
 </ul>
 </li>
+</
 
 <!-- -->
 <li><b>/account/payment</b>
@@ -36,6 +37,37 @@
 </ul>
 </li>
 
+<li>
+[ ] Remove timetable 
+</li>
+
+<li>
+[ ] Link Activities with Facility
+</li>
+
+<li>
+[ ] Remove timetable 
+</li>
+
+<li>
+[ ] Memberships expiration check
+</li>
+
+<li>
+[ ] Log user register
+</li>
+
+<li>
+[ ] Log user login
+</li>
+
+<li>
+[ ] Query weekly users usage
+</li>
+
+<li>
+[ ] Query user activity bookings
+</li>
 
 </ul>
 
