@@ -69,6 +69,11 @@
 [ ] Add user type
 </li>
 
+<li>
+[ ] Query all activities per facility from now on
+</li>
+
+
 </ul>
 
 <h1> Joe </h1>
