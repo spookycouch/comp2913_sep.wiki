@@ -106,6 +106,10 @@
 </ul>
 </li>
 
+<li>
+[ ] Manager page to create employees
+</li>
+
 </ul>
 
 
