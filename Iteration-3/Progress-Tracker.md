@@ -38,11 +38,11 @@
 </li>
 
 <li>
-[ ] Link Activities with Facility
+[x] Link Activities with Facility
 </li>
 
 <li>
-[ ] Remove timetable 
+[x] Remove timetable 
 </li>
 
 <li>
@@ -66,7 +66,7 @@
 </li>
 
 <li>
-[ ] Add user type
+[x] Add user type
 </li>
 
 <li>
