@@ -38,10 +38,6 @@
 </li>
 
 <li>
-[ ] Remove timetable 
-</li>
-
-<li>
 [ ] Link Activities with Facility
 </li>
 
