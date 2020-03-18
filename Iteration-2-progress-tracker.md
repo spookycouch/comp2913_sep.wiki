@@ -4,7 +4,7 @@
 <li><b>/account/memberships</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-memberships.ejs</i> <b>(Diego)</b>
+[x] Frontend - <i>account-memberships.ejs</i> <b>(Diego)</b>
 </li>
 <li>
 [x] Backend - <i>user.cancelMembership(), user.getMemberships()</i>
@@ -16,7 +16,7 @@
 <li><b>/account/details</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-details.ejs</i>
+[x] Frontend - <i>account-details.ejs</i>
 </li>
 <li>
 [x] Backend - <i>user.getDetails(), user.updateDetails()</i>
@@ -40,10 +40,10 @@
 <li><b>/account/payment</b>
 <ul>
 <li>
-[ ] Frontend - <i>account-payment.ejs</i>
+[x] Frontend - <i>account-payment.ejs</i>
 </li>
 <li>
-[ ] Backend - <i>user.getPayments() - user.addCard() - user.editCard() - user.deleteCard()</i>
+[x] Backend - <i>user.getPayments() - user.addCard() - user.editCard() - user.deleteCard()</i>
 </li>
 </ul>
 </li>
