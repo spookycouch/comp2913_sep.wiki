@@ -37,18 +37,6 @@
 </li>
 
 
-<!-- -->
-<li><b>book an activity</b>
-<ul>
-<li>
-[ ] Frontend - <i></i>
-</li>
-<li>
-[ ] Backend - <i></i>
-</li>
-</ul>
-</li>
-
 </ul>
 
 <h1> Joe </h1>
@@ -73,6 +61,18 @@
 </li>
 <li>
 [x] Backend - <i>api.js</i>
+</li>
+</ul>
+</li>
+
+<!-- -->
+<li><b>book an activity</b>
+<ul>
+<li>
+[ ] Frontend - <i></i>
+</li>
+<li>
+[ ] Backend - <i></i>
 </li>
 </ul>
 </li>
