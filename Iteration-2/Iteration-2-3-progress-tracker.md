@@ -104,6 +104,18 @@
 </li>
 
 
+<li><b>/register</b>
+<ul>
+<li>
+[x] Frontend - <i>login.ejs (register form)</i>
+</li>
+<li>
+[x] Backend - <i>user.registerUser(), ajax Validation 1, 2, 3</i>
+</li>
+</ul>
+</li>
+
+
 </ul>
 
 
