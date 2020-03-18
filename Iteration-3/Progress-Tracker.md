@@ -97,9 +97,6 @@
 <li><b>book an activity</b>
 <ul>
 <li>
-[ ] Frontend - <i></i>
-</li>
-<li>
 [ ] Backend - <i></i>
 </li>
 </ul>
@@ -145,6 +142,15 @@
 
 <li>
 [ ] Save in session the url  you are accessing to before login
+</li>
+
+<!-- -->
+<li><b>book an activity</b>
+<ul>
+<li>
+[ ] Frontend - <i></i>
+</li>
+</ul>
 </li>
 
 </ul>
