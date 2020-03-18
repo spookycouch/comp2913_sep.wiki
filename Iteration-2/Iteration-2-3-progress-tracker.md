@@ -93,6 +93,17 @@
 </li>
 </ul>
 </li>
+
+
+<li><b>/login</b>
+<ul>
+<li>
+[x] Frontend - <i>login.ejs</i>
+</li>
+</ul>
+</li>
+
+
 </ul>
 
 
