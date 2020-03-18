@@ -6,7 +6,7 @@
 | **0%**  | Book and pay for an activity at a specified date and time            | F    | 1, 2         | 1        |
 | **50%**  | Cancel membership                                                    | F    | 1, 2         | 2        |
 | **50%**  | Cancel booking                                                       | F    | 1, 2         | 1        |
-| **0%**  | Display images of facilities                                         | NF   | 1            | 3        |
+| **100%**  | Display images of facilities                                         | NF   | 1            | 3        |
 | **0%**  | Display pricing list for facilities                                  | NF   | 1,2          | 3        |
 | **0%**  | Option to book regular sessions (weekly) at a discounted rate        | F    | 1, 2         | 3        |
 | **0%** | Handle card payment for booking (simulated)                          | F    | 1, 2         | 1        |
@@ -16,7 +16,7 @@
 | **0%** | Print receipt (or generate a PDF)                                    | F    | 1,2          | 1        |
 | **0%** | Barcode or QR code on receipt, for validation                        | F    | 1, 2         | 3        |
 | **100%** | Support user accounts and user login                                 | F    | 1, 2, 3      | 2        |
-| **0%** | store user’s payment card details for quicker checkout               | F    | 1, 2         | 3        |
+| **50%** | store user’s payment card details for quicker checkout               | F    | 1, 2         | 3        |
 | **80%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
 | **0%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
 | **0%** | Display weekly usage graphically                                     | F    | 3            | 2        |
