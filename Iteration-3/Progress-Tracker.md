@@ -65,6 +65,10 @@
 [ ] Query user activity bookings
 </li>
 
+<li>
+[ ] Add user type
+</li>
+
 </ul>
 
 <h1> Joe </h1>
