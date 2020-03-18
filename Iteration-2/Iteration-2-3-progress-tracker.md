@@ -38,19 +38,6 @@
 
 
 <!-- -->
-<li><b>/activities</b>
-<ul>
-<li>
-[x] Frontend - <i>activities.ejs</i> <b>(Joe)</b>
-</li>
-<li>
-[x] Backend - <i>api.js</i> <b>(Joe)</b>
-</li>
-</ul>
-</li>
-
-
-<!-- -->
 <li><b>book an activity</b>
 <ul>
 <li>
@@ -77,6 +64,19 @@
 </li>
 </ul>
 </li>
+
+<!-- -->
+<li><b>/activities</b>
+<ul>
+<li>
+[x] Frontend - <i>activities.ejs</i>
+</li>
+<li>
+[x] Backend - <i>api.js</i>
+</li>
+</ul>
+</li>
+
 </ul>
 
 
