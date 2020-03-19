@@ -62,7 +62,7 @@
 </li>
 
 <li>
-[ ] Query user activity bookings
+[x] Query user activity bookings
 </li>
 
 <li>
@@ -70,7 +70,7 @@
 </li>
 
 <li>
-[ ] Query all activities per facility from now on
+[x] Query all activities per facility from now on
 </li>
 
 
