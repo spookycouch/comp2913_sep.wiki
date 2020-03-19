@@ -46,19 +46,19 @@
 </li>
 
 <li>
-[ ] Memberships expiration check
+[x] Memberships expiration check
 </li>
 
 <li>
-[ ] Log user register
+[x] Log user register
 </li>
 
 <li>
-[ ] Log user login
+[x] Log user login
 </li>
 
 <li>
-[ ] Query weekly users usage
+[x] Query weekly users usage
 </li>
 
 <li>
