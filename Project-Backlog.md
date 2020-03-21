@@ -1,7 +1,7 @@
 | Progress | Description                                                          | Type | UI component | Priority |
 |----|----------------------------------------------------------------------|------|--------------|----------|
-| **0%**  | View timetable of all facilities on a specified range of time/days   | F    | 1, 2, 3      | 1        |
-| **0%**  | View timetable of specified facility on a range of time/days         | F    | 1, 2, 3      | 1        |
+| **80%**  | View timetable of all facilities on a specified range of time/days   | F    | 1, 2, 3      | 1        |
+| **80%**  | View timetable of specified facility on a range of time/days         | F    | 1, 2, 3      | 1        |
 | **20%**  | Pay for monthly or annual membership                                 | F    | 1, 2         | 1        |
 | **0%**  | Book and pay for an activity at a specified date and time            | F    | 1, 2         | 1        |
 | **50%**  | Cancel membership                                                    | F    | 1, 2         | 2        |
