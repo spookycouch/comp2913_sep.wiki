@@ -14,7 +14,7 @@
 | **0%** | Send receipt via email                                               | F    | 2            | 1        |
 | **0%** | Store receipt, and display it on demand                              | F    | 1,2          | 1        |
 | **0%** | Print receipt (or generate a PDF)                                    | F    | 1,2          | 1        |
-| **0%** | Barcode or QR code on receipt, for validation                        | F    | 1, 2         | 3        |
+| **100%** | Barcode or QR code on receipt, for validation                        | F    | 1, 2         | 3        |
 | **100%** | Support user accounts and user login                                 | F    | 1, 2, 3      | 2        |
 | **50%** | store user’s payment card details for quicker checkout               | F    | 1, 2         | 3        |
 | **80%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
