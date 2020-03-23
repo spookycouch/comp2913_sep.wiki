@@ -7,7 +7,7 @@
 | **50%**  | Cancel membership                                                    | F    | 1, 2         | 2        |
 | **100%**  | Cancel booking                                                       | F    | 1, 2         | 1        |
 | **100%**  | Display images of facilities                                         | NF   | 1            | 3        |
-| **0%**  | Display pricing list for facilities                                  | NF   | 1,2          | 3        |
+| **100%**  | Display pricing list for facilities                                  | NF   | 1,2          | 3        |
 | **0%**  | Option to book regular sessions (weekly) at a discounted rate        | F    | 1, 2         | 3        |
 | **0%** | Handle card payment for booking (simulated)                          | F    | 1, 2         | 1        |
 | **0%** | Handle cash payment for booking (simulated)                          | F    | 2            | 1        |
