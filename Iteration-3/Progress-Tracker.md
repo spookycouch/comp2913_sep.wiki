@@ -132,6 +132,38 @@
 </ul>
 </li>
 
+<li><b>/account/bookings</b>
+<ul>
+<li>
+[x] Frontend - <i>account-booking.ejs</i>
+</li>
+<li>
+[x] Backend - Main.js</i>
+</li>
+</ul>
+</li>
+
+<li><b>/account/memberships</b>
+<ul>
+<li>
+[x] Frontend - <i>account-memberships.ejs</i>
+</li>
+<li>
+[x] Backend - Main.js</i>
+</li>
+</ul>
+</li>
+
+<li><b>/account/payment</b>
+<ul>
+<li>
+[x] Frontend - <i>account-payment.ejs</i>
+</li>
+<li>
+[x] Backend - Main.js</i>
+</li>
+</ul>
+</li>
 
 <li><b>/login</b>
 <ul>
