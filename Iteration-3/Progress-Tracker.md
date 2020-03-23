@@ -165,6 +165,29 @@
 </ul>
 </li>
 
+<li><b>/activities</b>
+<ul>
+<li>
+[x] Frontend - <i>activities.ejs</i>
+</li>
+<li>
+[x] Backend - <i>user.getActivitiesTimetable(), use.upcomingActivities()</i>
+</li>
+</ul>
+</li>
+
+
+<li><b>/Facilities/discover</b>
+<ul>
+<li>
+[x] Frontend - <i>facilities_discover.ejs</i>
+</li>
+<li>
+[x] Backend - <i>user.getFacilities_timetable</i>
+</li>
+</ul>
+</li>
+
 <li><b>/login</b>
 <ul>
 <li>
