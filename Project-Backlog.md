@@ -18,7 +18,7 @@
 | **100%** | Support user accounts and user login                                 | F    | 1, 2, 3      | 2        |
 | **50%** | store user’s payment card details for quicker checkout               | F    | 1, 2         | 3        |
 | **80%** | good security for user accounts and data                             | NF   | 1, 2         | 2        |
-| **0%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
+| **66%** | View weekly usage and  income: overall, per-activity and per-session | F    | 3            | 1        |
 | **0%** | Display weekly usage graphically                                     | F    | 3            | 2        |
 | **100%** | Provide a responsive, mobile-friendly user interface                 | NF   | 1            | 2        |
 | **50%** | Address issues of accessibility (colour & font choices, etc)         | NF   | 1, 2, 3      | 2        |
