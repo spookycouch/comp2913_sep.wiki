@@ -41,4 +41,5 @@ Meeting 5: Week 6, 13/3/20, 1200-1300
 * Project mostly on track
 
 Meeting 6: Week 7, 18/3/20, 1730-1930
+* Discord voice chat
 * Plans for project work from home
