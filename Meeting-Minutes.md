@@ -5,6 +5,9 @@
 | 2 | P | P | P | P | P | P | - |
 | 3 | P | P | P | P | P | A | - |
 | 4 | P | P | P | P | P | P | - |
+| 5 | P | A | P | P | P | P | Diego: feeling unwell |
+| 6 | P | P | P | A | P | A | - |
+
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
 *  Laidlaw meeting room booked by Artyom
@@ -31,3 +34,11 @@ Meeting 3: Week 4, 28/2/20, 1015-1045
 Meeting 4: Week 5, 3/3/20, 1400-1500
 * Merging the web app, server and master branches on git
 * Updating scrum board for phase 3
+
+Meeting 5: Week 6, 13/3/20, 1200-1300
+* Met with Amy to discuss progress
+* Not enough development on front-end, role switch agreed
+* Project mostly on track
+
+Meeting 6: Week 7, 18/3/20, 1730-1930
+* Plans for project work from home
