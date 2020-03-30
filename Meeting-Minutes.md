@@ -6,7 +6,8 @@
 | 3 | P | P | P | P | P | A | - |
 | 4 | P | P | P | P | P | P | - |
 | 5 | P | A | P | P | P | P | Diego: feeling unwell |
-| 6 | P | P | P | A | P | A | - |
+| 6 | P | P | P | A | P | A | Georgy: probably evacuating the UK |
+| 7 | P | P | P | A | P | A | - |
 
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
@@ -43,3 +44,7 @@ Meeting 5: Week 6, 13/3/20, 1200-1300
 Meeting 6: Week 7, 18/3/20, 1730-1930
 * Discord voice chat
 * Plans for project work from home
+
+Meeting 7: Week 9, 30/3/20, 1500-1600
+* Discord voice chat
+* Finishing up features
