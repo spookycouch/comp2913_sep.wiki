@@ -48,3 +48,4 @@ Meeting 6: Week 7, 18/3/20, 1730-1930
 Meeting 7: Week 9, 30/3/20, 1500-1600
 * Discord voice chat
 * Finishing up features
+* Plans for deployment
