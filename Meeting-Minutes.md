@@ -5,7 +5,7 @@
 | 2 | P | P | P | P | P | P | - |
 | 3 | P | P | P | P | P | A | - |
 | 4 | P | P | P | P | P | P | - |
-| 5 | P | A | P | P | P | P | Diego: feeling unwell |
+| 5 | P | A | P | P | P | A | Diego: feeling unwell |
 | 6 | P | P | P | A | P | A | Georgy: probably evacuating the UK |
 | 7 | P | P | P | A | P | A | - |
 
