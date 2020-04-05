@@ -13,6 +13,7 @@
 *  [Iteration 2: Construction Phase](Iteration 2)
 *  [Iteration 3: Construction Phase](Iteration 3)
 
+![Iteration 3 demo](uploads/8ed9b6f7fcf19b138af18f0e30932f01/sprint_3_lo_res.mp4)
 ## Testing
 
 * [Testing](Testing)
