@@ -13,6 +13,18 @@ As at 5 April 2020:
 | 7 | INSERT Payment             | OK   | - |
 
 # UI Tests
+
+## Design Patterns
+With reference to lectures 5 and 9 of Tom Kelly's UI lectures, the website was observed
+for UI patterns to justify a good User Experience (UX).
+
+### 07/04/20 All pages
+*  Home Link
+*  Sign-in
+*  Navigation tabs
+*  Fat footer
+*  Responsive design
+
 ## Cognitive Walkthroughs
 ### 25/03/20 Booking an Kick Boxing session next month
 Steps taken from Home page:
