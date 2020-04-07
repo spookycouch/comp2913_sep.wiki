@@ -12,7 +12,7 @@ As at 5 April 2020:
 | 6 | INSERT Card BookedActivity | OK   | - |
 | 7 | INSERT Payment             | OK   | - |
 
-# UI Tests
+# User Interface Tests
 
 ## Design Patterns
 With reference to lectures 5 and 9 of Tom Kelly's UI lectures, the website was observed
@@ -24,6 +24,29 @@ for UI patterns to justify a good User Experience (UX).
 *  Navigation tabs
 *  Fat footer
 *  Responsive design
+
+### 07/04/20 Home page
+* Carousel
+
+### 07/04/20 Memberships page
+* Middle option bias
+
+
+## Visual Design
+With reference to lecture 7 of Tom Kelly's UI lectures, the website was observed
+for visual design to justify a good UX.
+
+### 07/04/20 All pages
+* blue, green and yellow colour scheme: promotes trust, safety and happiness
+* texture: shapes and shading for a clean appearance
+* block font: conveys amazement
+
+### 07/04/20 Home, Membership pages
+* grouping: Z layout
+
+### 07/04/20 Facilities, Activities, Account pages
+* grouping: F layout
+
 
 ## Cognitive Walkthroughs
 ### 25/03/20 Booking a Kickboxing session next month
