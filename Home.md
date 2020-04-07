@@ -16,7 +16,9 @@
 ![Iteration 3 demo](uploads/8ed9b6f7fcf19b138af18f0e30932f01/sprint_3_lo_res.mp4)
 ## Testing
 
-* [Testing](Testing)
+* [Unit Tests](Unit Tests)
+* [Non-Functional Requirements](Non-Functional Requirements Tests)
+* [User Interface Tests](User Interface Tests)
 
 ## Meetings
 *  [Minutes](Meeting Minutes)
