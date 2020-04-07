@@ -26,7 +26,7 @@ for UI patterns to justify a good User Experience (UX).
 *  Responsive design
 
 ## Cognitive Walkthroughs
-### 25/03/20 Booking an Kick Boxing session next month
+### 25/03/20 Booking a Kickboxing session next month
 Steps taken from Home page:
 1.  click on "Book an Activity"
 2.  navigate to timetable
