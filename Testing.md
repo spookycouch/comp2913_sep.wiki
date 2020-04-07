@@ -14,8 +14,21 @@ As at 5 April 2020:
 
 # UI Tests
 ## Cognitive Walkthroughs
-### Booking an Kick Boxing session next month
-From Home page:
+### 25/03/20 Booking an Kick Boxing session next month
+Steps taken from Home page:
 1.  click on "Book an Activity"
 2.  navigate to timetable
-3.  click on --TODO--
+3.  click on a date to select a week view
+4.  search each date for a kickboxing session
+5.  repeat steps 3 and 4 until a kickboxing session is found
+6.  click "Book" on the kickboxing entry
+7.  click "Proceed to Payment" on the pop-up
+
+Feedback:
+*  straightforward navigation between pages
+*  good use of colour for grouping items
+*  adequate feedback when hovering cursor over buttons
+*  searching for kickboxing session using the timetable is cumbersome
+
+Action taken:
+*  47e67d8671b5791a47a99ed46a83e588d255ebe8 upcoming activity filter added to make search easier
