@@ -41,8 +41,6 @@ Implementation Diagram - Sam
 
 ## Non-functional Requirements
 
-<h1> Non-functional requirements </h1>
-
 <small>Include these within design brief and delete this page as necessary </small>
 
 | Non-functional Requirement | UI Component |
