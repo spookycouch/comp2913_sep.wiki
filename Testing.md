@@ -12,6 +12,15 @@
 | 6 | INSERT Card BookedActivity | OK   | - |
 | 7 | INSERT Payment             | OK   | - |
 
+
+# Non-Functional Requirements
+## Security
+*  Payment information is stored with service provider; designed for secure storage
+*  CSRF protection on all requests
+*  Passwords are hashed using MD5 to prevent theft
+
+
+
 # User Interface Tests
 
 ## Design Patterns
