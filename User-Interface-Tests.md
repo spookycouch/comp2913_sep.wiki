@@ -54,3 +54,23 @@ Feedback:
 
 Action taken:
 *  47e67d8671b5791a47a99ed46a83e588d255ebe8 upcoming activity filter added to make search easier
+
+
+### 09/04/20 Registration and login
+Steps taken from Home page:
+1. click on "Login"
+2. click on "Register"
+3. Fill out fields
+4. click "Next"
+5. repeat 3 and 4 until clicking "Register"
+6. auto-login
+
+Feedback:
+* No clear registration link from home
+* "JOIN NOW" for membership may be mistaken for registration
+* "Register" button blends slightly into background
+* Straightforward navigation of registration form
+* User-friendly auto-login
+
+Action taken:
+* issue #27 opened regarding "Register" buttons on Home and Login pages
