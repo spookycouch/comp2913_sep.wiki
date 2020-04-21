@@ -8,6 +8,7 @@
 | 5 | P | A | P | P | P | A | Diego: feeling unwell |
 | 6 | P | P | P | A | P | A | Georgy: probably evacuating the UK |
 | 7 | P | P | P | A | P | A | - |
+| 8 | P | P | A | A | P | A | - |
 
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
@@ -49,3 +50,7 @@ Meeting 7: Week 9, 30/3/20, 1500-1600
 * Discord voice chat
 * Finishing up features
 * Plans for deployment
+
+Meeting 8: Week 12, 21/04/20, 1500-1600
+* Discord voice chat
+* Plans to finish payments
