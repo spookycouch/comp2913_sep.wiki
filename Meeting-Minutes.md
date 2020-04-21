@@ -54,3 +54,4 @@ Meeting 7: Week 9, 30/3/20, 1500-1600
 Meeting 8: Week 12, 21/04/20, 1500-1600
 * Discord voice chat
 * Plans to finish payments
+* Discussed final report
