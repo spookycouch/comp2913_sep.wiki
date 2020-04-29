@@ -36,14 +36,14 @@ Abnormal data:
 
 | No   | Item |  Type             | Card Number      | Expiry | CVC | Expected Result | Result | Action Taken |
 | ---  | ---  | ---              | ---              | ---    | --- | ---             | ---    |---          |
-| 12   | A1 : Swimming | Visa - expired             | 4242424242424242 | 01/01  | 000 | ERROR           | | None         |
-| 13   | A2 : Kick Boxing | Visa - invalid date             | 4242424242424242 | 99/22  | 000 | ERROR              | | None         |
-| 14   | A3 : Football | Visa - invalid date             | 4242424242424242 | 1  | 000 | ERROR             | | None         |
-| 15   | A4 : Squash| Visa - invalid date             | 4242424242424242 |   | 000 | ERROR          | | None         |
-| 16   | A5 : Running| Master - invalid CVC       | 5555555555554444 | 01/22  | 9 | ERROR              | | None         |
-| 17   | Squash Monthly - A4 | Master - invalid CVC      | 5555555555554444 | 01/22  | 9999 | ERROR              | | None         |
-| 18   | Squash Annual - A4 | Master - invalid CVC       | 5555555555554444 | 01/22  |  | ERROR         | | None         |
-| 19   | Running Monthly - A5 | Invalid          | 1 | 01/22  | 000 | ERROR              | | None         |
-| 20   | Running Annual - A5 | Invalid          | abcdabcdabcdabcd | 01/22  | 000 | ERROR              | | None         |
-| 21   | Sports Pass | Invalid          | 4242424242424242 4242424242424242 | 01/22  | 000 | ERROR      | | None |
-| 22   | Sports Pass | Invalid          |  | 01/22  | 000 | ERROR              | | None         |
+| 12   | A1 : Swimming | Visa - expired             | 4242424242424242 | 01/01  | 000 | ERROR | ERROR | None         |
+| 13   | A2 : Kick Boxing | Visa - invalid date             | 4242424242424242 | 99/22  | 000 | ERROR | Not accepted | None         |
+| 14   | A3 : Football | Visa - invalid date             | 4242424242424242 | 1  | 000 | ERROR | ERROR | None         |
+| 15   | A4 : Squash| Visa - invalid date             | 4242424242424242 |   | 000 | ERROR | ERROR | None         |
+| 16   | A5 : Running| Master - invalid CVC       | 5555555555554444 | 01/22  | 9 | ERROR    | ERROR | None  |
+| 17   | Squash Monthly - A4 | Master - invalid CVC      | 5555555555554444 | 01/22  | 9999 | ERROR | Not accepted | None         |
+| 18   | Squash Annual - A4 | Master - invalid CVC       | 5555555555554444 | 01/22  |  | ERROR  | ERROR | None         |
+| 19   | Running Monthly - A5 | Invalid          | 1 | 01/22  | 000 | ERROR | ERROR | None         |
+| 20   | Running Annual - A5 | Invalid      | abcdabcdabcdabcd | 01/22  | 000 | ERROR  | Not accepted | None      |
+| 21   | Sports Pass | Invalid  | 4242424242424242 4242424242424242 | 01/22  | 000 | ERROR | Not accepted | None |
+| 22   | Sports Pass | Invalid          |  | 01/22  | 000 | ERROR              | ERROR | None         |
