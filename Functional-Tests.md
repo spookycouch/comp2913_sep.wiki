@@ -1,5 +1,5 @@
 # Functional Tests
-## Booking and Payments
+## Membership, Bookings and Payments
 Payments comprise many moving parts (Stripe API, database integration, front-end validation), so the functional test approach was taken to carry out testing.
 
 Valid test cards taken from [Stripe Docs](https://stripe.com/docs/testing).
