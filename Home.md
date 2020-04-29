@@ -17,6 +17,7 @@
 ## Testing
 
 * [Unit Tests](Unit Tests)
+* [Functional Tests](Functional Tests)
 * [Non-Functional Requirements](Non-Functional Requirements Tests)
 * [User Interface Tests](User Interface Tests)
 
