@@ -32,14 +32,14 @@ Abnormal data:
 
 | No   | Type             | Card Number      | Expiry | CCV | Expected Result | Result | Action Taken |
 | ---  | ---              | ---              | ---    | --- | ---             | ---    |---          |
-| 12   | Visa             | 4242424242424242 | 01/01  | 000 | OK              | | None         |
-| 13   | Visa             | 4242424242424242 | 99/22  | 000 | OK              | | None         |
-| 14   | Visa             | 4242424242424242 | 1  | 000 | OK              | | None         |
-| 15   | Visa             | 4242424242424242 |   | 000 | OK              | | None         |
-| 16   | Mastercard       | 5555555555554444 | 01/22  | 9 | OK              | | None         |
-| 17   | Mastercard       | 5555555555554444 | 01/22  | 9999 | OK              | | None         |
-| 18   | Mastercard       | 5555555555554444 | 01/22  |  | OK              | | None         |
-| 19   | Invalid          | 1 | 01/22  | 000 | OK              | | None         |
-| 20   | Invalid          | abcdabcdabcdabcd | 01/22  | 000 | OK              | | None         |
-| 21   | Invalid          | 42424242424242424242424242424242 | 01/22  | 000 | OK              | | None         |
-| 22   | Invalid          |  | 01/22  | 000 | OK              | | None         |
+| 12   | Visa             | 4242424242424242 | 01/01  | 000 | ERROR           | | None         |
+| 13   | Visa             | 4242424242424242 | 99/22  | 000 | ERROR              | | None         |
+| 14   | Visa             | 4242424242424242 | 1  | 000 | ERROR             | | None         |
+| 15   | Visa             | 4242424242424242 |   | 000 | ERROR          | | None         |
+| 16   | Mastercard       | 5555555555554444 | 01/22  | 9 | ERROR              | | None         |
+| 17   | Mastercard       | 5555555555554444 | 01/22  | 9999 | ERROR              | | None         |
+| 18   | Mastercard       | 5555555555554444 | 01/22  |  | ERROR         | | None         |
+| 19   | Invalid          | 1 | 01/22  | 000 | ERROR              | | None         |
+| 20   | Invalid          | abcdabcdabcdabcd | 01/22  | 000 | ERROR              | | None         |
+| 21   | Invalid          | 42424242424242424242424242424242 | 01/22  | 000 | ERROR              | | None         |
+| 22   | Invalid          |  | 01/22  | 000 | ERROR              | | None         |
