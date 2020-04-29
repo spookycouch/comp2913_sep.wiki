@@ -6,7 +6,7 @@ Valid test cards taken from [Stripe Docs](https://stripe.com/docs/testing).
 
 Key: A# for activity of ID # (e.g. A1 for Activity 1: Swimming)
 
-### 29/04/20
+### 29/04/20 (All tests passed)
 
 Normal data:
 
