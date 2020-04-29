@@ -8,7 +8,7 @@ Valid test cards taken from [Stripe Docs](https://stripe.com/docs/testing)
 
 Normal data:
 
-| No  | Type             | Card Number      | Expiry | CCV | Expected Result | Result | Action Taken |
+| No  | Type             | Card Number      | Expiry | CVC | Expected Result | Result | Action Taken |
 | --- | ---              | ---              | ---    | --- | ---             | ---    |---          |
 | 0   | Visa             | 4242424242424242 | 01/22  | 000 | OK              | | None         |
 | 1   | Visa Debit       | 4000056655665556 | 04/22  | 000 | OK              | | None         |
@@ -19,7 +19,7 @@ Normal data:
 
 Extreme data:
 
-| No  | Type             | Card Number      | Expiry | CCV | Expected Result | Result | Action Taken |
+| No  | Type             | Card Number      | Expiry | CVC | Expected Result | Result | Action Taken |
 | --- | ---              | ---              | ---    | --- | ---             | ---    |---          |
 | 6   | Visa             | 4242424242424242 | 04/20  | 000 | OK              | | None         |
 | 7   | Visa Debit       | 4000056655665556 | 04/20  | 000 | OK              | | None         |
@@ -30,7 +30,7 @@ Extreme data:
 
 Abnormal data:
 
-| No   | Type             | Card Number      | Expiry | CCV | Expected Result | Result | Action Taken |
+| No   | Type             | Card Number      | Expiry | CVC | Expected Result | Result | Action Taken |
 | ---  | ---              | ---              | ---    | --- | ---             | ---    |---          |
 | 12   | Visa             | 4242424242424242 | 01/01  | 000 | ERROR           | | None         |
 | 13   | Visa             | 4242424242424242 | 99/22  | 000 | ERROR              | | None         |
