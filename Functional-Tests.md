@@ -43,5 +43,5 @@ Abnormal data:
 | 18   | Squash Annual - A4 | Master - invalid CVC       | 5555555555554444 | 01/22  |  | ERROR         | | None         |
 | 19   | Running Monthly - A5 | Invalid          | 1 | 01/22  | 000 | ERROR              | | None         |
 | 20   | Running Annual - A5 | Invalid          | abcdabcdabcdabcd | 01/22  | 000 | ERROR              | | None         |
-| 21   | Sports Pass | Invalid          | 42424242424242424242424242424242 | 01/22  | 000 | ERROR      | | None |
+| 21   | Sports Pass | Invalid          | 4242424242424242 4242424242424242 | 01/22  | 000 | ERROR      | | None |
 | 22   | Sports Pass | Invalid          |  | 01/22  | 000 | ERROR              | | None         |
