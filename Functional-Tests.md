@@ -10,12 +10,12 @@ Normal data:
 
 | No  | Item       | Type             | Card Number      | Expiry | CVC | Expected Result | Result | Action Taken |
 | --- | ---        | ---              | ---              | ---    | --- | ---             | ---    |---          |
-| 0   | Activity 1 | Visa        | 4242424242424242 | 01/22  | 000 | OK              | | None         |
-| 1   | Activity 2 | Visa Debit       | 4000056655665556 | 04/22  | 000 | OK              | | None         |
-| 2   | Activity 3 | Mastercard       | 5555555555554444 | 01/22  | 000 | OK              | | None         |
-| 3   | Activity 4 | Mastercard Debit | 5200828282828210 | 04/22  | 000 | OK              | | None         |
-| 4   | Activity 5 | American Express | 378282246310005  | 01/22  | 000 | OK              | | None         |
-| 5   | Activity 6 | Diners Club      | 3056930009020004 | 01/22  | 000 | OK              | | None         |
+| 0   | Activity 1 | Visa        | 4242424242424242 | 01/22  | 000 | Confirmed      | Confirmed | None   |
+| 1   | Activity 2 | Visa Debit       | 4000056655665556 | 04/22  | 000 | Confirmed | Confirmed | None         |
+| 2   | Activity 3 | Mastercard       | 5555555555554444 | 01/22  | 000 | Confirmed | Confirmed | None         |
+| 3   | Activity 4 | Mastercard Debit | 5200828282828210 | 04/22  | 000 | Confirmed | Confirmed | None         |
+| 4   | Activity 5 | American Express | 378282246310005  | 01/22  | 000 | Confirmed | Confirmed | None         |
+| 5   | Activity 6 | Diners Club      | 3056930009020004 | 01/22  | 000 | Confirmed | Card declined | Stripe API issue, None taken         |
 
 Extreme data:
 
