@@ -85,10 +85,10 @@
 [x] Frontend - <i>facilities.ejs</i> <b>(Joe)</b>
 </li>
 <li>
-[ ] Backend - <i></i>
+[x] Backend - <i></i>
 </li>
+
 </ul>
-</li>
 
 <!-- -->
 <li><b>/activities</b>
@@ -100,19 +100,18 @@
 [x] Backend - <i>api.js</i>
 </li>
 </ul>
-</li>
+
 
 <!-- -->
 <li><b>book an activity</b>
 <ul>
 <li>
-[ ] Backend - <i></i>
+[x] Backend - <i></i>
 </li>
 </ul>
 </li>
 
 <li>
-[ ] Manager page to create employees
 </li>
 
 </ul>
