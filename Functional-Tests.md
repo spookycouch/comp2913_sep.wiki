@@ -47,3 +47,28 @@ Abnormal data:
 | 20   | Running Annual - A5 | Invalid      | abcdabcdabcdabcd | 01/22  | 000 | ERROR  | Not accepted | None      |
 | 21   | Sports Pass | Invalid  | 4242424242424242 4242424242424242 | 01/22  | 000 | ERROR | Not accepted | None |
 | 22   | Sports Pass | Invalid          |  | 01/22  | 000 | ERROR              | ERROR | None         |
+
+## Payment confirmation emails
+
+### 02/05/20 (All tests passed)
+
+Booking with card payment:
+
+![Booking with card payment](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/A18.png)
+
+Booking with membership:
+
+![Booking with membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/A19.png)
+
+Monthly membership:
+
+![Monthly membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/M52.png)
+
+Annual membership:
+
+![Annual membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/M53.png)
+
+Sports pass:
+
+![Sports Pass](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/M54.png)
+
