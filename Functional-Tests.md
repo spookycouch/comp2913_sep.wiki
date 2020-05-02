@@ -52,21 +52,39 @@ Abnormal data:
 
 ### 02/05/20 (All tests passed)
 
+A new account under the email sc18j3j@leeds.ac.uk was created for testing.
+
+Various payments were made using the account to test if payment confirmation was sent and the correct details appeared in the email.
+
+<br>
+
 Booking with card payment:
 
 ![Booking with card payment](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/A18.png)
+
+
+<br>
 
 Booking with membership:
 
 ![Booking with membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/A19.png)
 
+
+<br>
+
 Monthly membership:
 
 ![Monthly membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/M52.png)
 
+
+<br>
+
 Annual membership:
 
 ![Annual membership](https://gitlab.com/joejeffcock/comp2913_sep/-/raw/master/doc/tests/M53.png)
+
+
+<br>
 
 Sports pass:
 
