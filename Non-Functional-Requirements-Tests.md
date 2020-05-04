@@ -1,5 +1,8 @@
 # Non-Functional Requirements
 
+## Responsive, mobile-friendly UI
+* Layout and scale of website is adaptive to device size
+
 ## Accessibility
 * Block font and clear presentation used throughout
 * Blue, yellow, green and purple primary colours (no red-green combinations)
