@@ -30,7 +30,7 @@
 
 [Test cases (YAML)](https://gitlab.com/joejeffcock/comp2913_sep/-/blob/master/test/central_system/test_node/test_node.yaml)
 
-### 25/04/20
+### 25/04/20 (All tests passed)
 
 | No | Test | Result | Action Taken |
 | ---                            | --- | --- | --- |
