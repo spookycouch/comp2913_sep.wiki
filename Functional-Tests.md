@@ -50,13 +50,11 @@ Abnormal data:
 
 ## Payment confirmation emails
 
-### 02/05/20 (All tests passed)
-
 A new account under the email sc18j3j@leeds.ac.uk was created for testing.
 
 Various payments were made using the account to test if payment confirmation was sent and the correct details appeared in the email.
 
-<br>
+### 02/05/20 (All tests passed)
 
 Booking with card payment:
 
