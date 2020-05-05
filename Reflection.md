@@ -13,7 +13,7 @@ The following strengths were also observed throughout the project:
 * The specialist was able to use problem-solving to tackle challenging back-end problems
 
 However, Belbin Team Roles also highlight weaknesses observed across personality types, such as:
-* Company Workers and Monitor Evaluators required clear goals
+* Company Workers and Monitor Evaluators requiring clear goals
 * Chairs offloading work to others
 * Specialists working as individuals
 * Plants refusing to accept others' ideas
