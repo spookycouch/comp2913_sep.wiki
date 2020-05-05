@@ -26,6 +26,9 @@
 * [Non-Functional Requirements](Non-Functional Requirements Tests)
 * [User Interface Tests](User Interface Tests)
 
+## Reflection
+* [End of project reflection](Reflection)
+
 ## Meetings
 *  [Minutes](Meeting Minutes)
 
