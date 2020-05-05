@@ -13,7 +13,7 @@
 *  [Iteration 0: Concept Phase](Concept Phase)
 *  [Iteration 1: Inception Phase](Inception Phase)
 *  [Iteration 2: Construction Phase (users and security)](Iteration 2)
-*  [Iteration 3: Construction Phase (bookings and site management)](Iteration 3)
+*  [Iteration 3: Construction Phase (bookings and site management)](Iteration 3/Overview)
 *  [Iteration 4: Construction Phase (payment and finalisation)](Iteration 4)
 
 &nbsp;
