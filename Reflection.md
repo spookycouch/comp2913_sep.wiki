@@ -32,4 +32,6 @@ The following precautions were taken to mitigate such weaknesses, and helped to 
 * Regular group meetings to ensure the project is on track and the correct work is being done
 * Role-switching to allow members to freely implement ideas that motivated them
 
+Understanding each others' Belbin Team Roles greatly impacted the team's productivity, as members knew in advance how to accommodate for one another's strengths and weaknesses throughout development, allowing the correct workloads to be given to each member.
+
 ## Working off-campus
