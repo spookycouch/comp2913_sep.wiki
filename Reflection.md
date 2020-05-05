@@ -1,0 +1,24 @@
+# Reflection
+
+## Belbin Team Roles
+At the [start of the project](Belbin Team Roles), we found that our team members exhibited traits of the following Belbin Team Roles:
+* Company Worker
+* Plant
+* Chair
+* Monitor Evaluator
+* Resource Investigator
+* Shaper
+* Specialist
+
+The immediate strengths of this configuration was in the diversity of team roles. With at least one of each of a Chair, Plant and a Monitor Evaluator, we were able to form a balanced team as defined in COMP1911 Lecture 12 by Jill Duggleby.
+
+The following strengths were also observed throughout the project:
+* Our company workers were initiative in starting work on different sections of the project
+* Company workers often delivered functionality ahead of schedule
+* The Chair was able to effectively lead all team meetings and direct the group
+* Our Resource Investigator showed passion for the project and countributed quality work
+* The specialist was able to use problem-solving to tackle challenging back-end problems
+
+However, Belbin Team Roles also highlight weaknesses observed across personality types.
+
+## Working off-campus
