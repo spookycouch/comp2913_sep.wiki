@@ -1,14 +1,7 @@
 # Reflection
 
 ## Belbin Team Roles
-At the [start of the project](Belbin Team Roles), we found that our team members exhibited traits of the following Belbin Team Roles:
-* Company Worker
-* Plant
-* Chair
-* Monitor Evaluator
-* Resource Investigator
-* Shaper
-* Specialist
+At the start of the project, we found that our team members exhibited traits of the following [Belbin Team Roles](Belbin Team Roles).
 
 The immediate strengths of this configuration was in the diversity of team roles. With at least one of each of a Chair, Plant and a Monitor Evaluator, we were able to form a balanced team as defined in COMP1911 Lecture 12 by Jill Duggleby.
 
