@@ -19,7 +19,7 @@ However, Belbin Team Roles also highlight weaknesses observed across personality
 * Plants refusing to accept others' ideas
 * Resource Investigators working without a clear plan
 
-The following precautions were taken to mitigate such weaknesses, and helped to ensure that the team was functioning happily and effectively:
+The following precautions were taken to mitigate such weaknesses, ensuring that the team was functioning happily and effectively:
 * Active discussion on group chats (Facebook Messenger, Discord) to ensure the work of individuals fit with others'
 * Clearly defined phases to motivate the frequent release of deliverables 
 * Regular group meetings to ensure the project is on track and the correct work is being done
