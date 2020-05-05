@@ -19,6 +19,17 @@ The following strengths were also observed throughout the project:
 * Our Resource Investigator showed passion for the project and countributed quality work
 * The specialist was able to use problem-solving to tackle challenging back-end problems
 
-However, Belbin Team Roles also highlight weaknesses observed across personality types.
+However, Belbin Team Roles also highlight weaknesses observed across personality types, such as:
+* Company Workers and Monitor Evaluators required clear goals
+* Chairs offloading work to others
+* Specialists working as individuals
+* Plants refusing to accept others' ideas
+* Resource Investigators working without a clear plan
+
+The following precautions were taken to mitigate such weaknesses, and helped to ensure that the team was functioning happily and effectively:
+* Active discussion on group chats (Facebook Messenger, Discord) to ensure the work of individuals fit with others'
+* Clearly defined phases to motivate the frequent release of deliverables 
+* Regular group meetings to ensure the project is on track and the correct work is being done
+* Role-switching to allow members to freely implement ideas that motivated them
 
 ## Working off-campus
