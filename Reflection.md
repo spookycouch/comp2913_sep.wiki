@@ -34,7 +34,7 @@ Communication tools that functioned well:
 
 Software Engineering tools that functioned well:
 * **GitLab** provided many features that allowed the team to function effectively before moving off-campus, and tools such as version control, the issue tracker and the wiki helped the team stay on-track and contribute to the final product throughout the project.
-* **Trello** was used to host our team scrumboard from the start of the project, where the convenience of an online board allowed everyone to keep track of development.
+* **Trello** was used to host our team scrum board from the start of the project, where the convenience of an online board allowed everyone to keep track of development.
 * **VS Code** provided many tools to manage conflicts and validate code when merging branches with other teammates.
 * **MySQL Workbench** allowed us to quickly import the latest version of the project database with ease.
 * **Heroku** was used to publish our project and let anyone test the latest stable release.
@@ -42,3 +42,4 @@ Software Engineering tools that functioned well:
 Software Engineering processes that functioned well:
 * **Pair Programming** over voice chat allowed us to quickly overcome challenges and develop code faster than if it were to be done individually.
 * **Agile Development** defined clear and achievable goals for each member, motivating continued development off-campus and constant improvements towards the final product.
+* **Scrum boards** meant that features falling behind in development were easily identified and could be picked up by other members to ensure smooth progression of the project.
