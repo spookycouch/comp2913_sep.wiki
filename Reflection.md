@@ -57,4 +57,4 @@ The tools used for the project remained mostly unaffected by the move off-campus
 ### Impact on the planned delivery of our product
 Due to the unforseen circumstances, additional features such as a mobile app to accompany the website were not able to be completed, as members found it harder to find access to time and resources.
 
-However, the use of tools and processes that accommodate remote development allowed many core features of the project to be finished according to plan. Since the project was ahead of schedule prior to moving off-campus, the team was able to complete remaining items on the backlog and polish the look and feel of the product in time for the project deadline.
+However, the use of tools and processes that accommodate remote development allowed many core features of the project to be finished according to plan. Since the project was ahead of schedule prior to moving off-campus, the team was able to complete most of what we had initially set out to do, as well as polish the look and feel of the final product in time for the project deadline.
