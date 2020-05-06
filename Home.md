@@ -26,11 +26,11 @@
 * [Non-Functional Requirements](Non-Functional Requirements Tests)
 * [User Interface Tests](User Interface Tests)
 
-## User Manuals
+## Manuals
 
 * [Customer user manual](Customer User Manual)
 * [Employee user manual](Employee User Manual)
-* [Developer user manual]()
+* [Developer manual]()
 
 ## Reflection
 * [End-of-project reflection](Reflection)
