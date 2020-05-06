@@ -40,6 +40,6 @@ Software Engineering tools that functioned well:
 * **Heroku** was used to publish our project and let anyone test the latest stable release.
 
 Software Engineering processes that functioned well:
-* **Pair Programming** over voice chat allowed us to quickly overcome challenges and develop code faster than if it were to be done individually.
-* **Agile Development** defined clear and achievable goals for each member, motivating continued development off-campus and constant improvements towards the final product.
+* **Agile development** defined clear and achievable goals for each member, motivating continued development off-campus and constant improvement towards the final product.
+* **Pair programming** over voice chat allowed us to quickly overcome challenges and develop code faster than if it were to be done individually.
 * **Scrum boards** meant that features falling behind in development were easily identified and could be picked up by other members to ensure smooth progression of the project.
