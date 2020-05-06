@@ -28,18 +28,26 @@ The following precautions were taken to mitigate such weaknesses, ensuring that 
 Understanding each others' Belbin Team Roles greatly impacted the team's productivity, as members knew in advance how to accommodate for one another's strengths and weaknesses throughout development. This allowed the correct workloads to be given to each member.
 
 ## Working off-campus
-Communication tools that functioned well:
+### Tools and processes that functioned well
+Communication tools:
 * **Facebook Messenger** was already the primary means of discussing and resolving issues, meaning communication about the project was just as efficient off-campus. 
 * **Discord** voice chats were used for team meetings, promoting pair-programming through the flexibility of an online presence and allowing for more in-depth discussions with file sharing and the ability to browse the internet.
 
-Software Engineering tools that functioned well:
+Software Engineering tools:
 * **GitLab** provided many features that allowed the team to function effectively before moving off-campus, and tools such as version control, the issue tracker and the wiki helped the team stay on-track and contribute to the final product throughout the project.
 * **Trello** was used to host our team scrum board from the start of the project, where the convenience of an online board allowed everyone to keep track of development.
 * **VS Code** provided many tools to manage conflicts and validate code when merging branches with other teammates.
 * **MySQL Workbench** allowed us to quickly import the latest version of the project database with ease.
 * **Heroku** was used to publish our project and let anyone test the latest stable release.
 
-Software Engineering processes that functioned well:
+Software Engineering processes:
 * **Agile development** defined clear and achievable goals for each member, motivating continued development off-campus and constant improvement towards the final product.
 * **Pair programming** over voice chat allowed us to quickly overcome challenges and develop code faster than if it were to be done individually.
 * **Scrum boards** meant that features falling behind in development were easily identified and could be picked up by other members to ensure smooth progression of the project.
+
+### Tools and processes that did not function well
+
+The tools used for the project remained mostly unaffected by the move off-campus, as most of us were already contributing remotely towards the project through GitLab and Trello. However, a few issues were introduced to processes that limited their effectiveness:
+
+* **Agile development** promotes a flexible development cycle where improvements are made at each iteration. Towards the end of the project, fewer tasks were due for completion and hence productivity dropped as less work needed to be done.
+* **Group meetings** saw a drop in attendance, as it was harder to keep track of meetings off-campus since members had different timetables.
