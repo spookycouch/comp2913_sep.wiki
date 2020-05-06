@@ -29,6 +29,8 @@ Understanding each others' Belbin Team Roles greatly impacted the team's product
 
 ## Working off-campus
 ### Tools and processes that functioned well
+The move to off-campus development prompted us to explore new tools and processes, and make extensive use of our previously adopted methods to continue working on the project. A few of the tools and processes that functioned well off-campus are listed below.
+
 Communication tools:
 * **Facebook Messenger** was already the primary means of discussing and resolving issues, meaning communication about the project was just as efficient off-campus. 
 * **Discord** voice chats were used for team meetings, promoting pair-programming through the flexibility of an online presence and allowing for more in-depth discussions with file sharing and the ability to browse the internet.
