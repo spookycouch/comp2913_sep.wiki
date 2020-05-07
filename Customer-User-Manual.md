@@ -1,4 +1,12 @@
 # EDGY GYM Customer Guide
+
+* [Registration and Login](Customer User Manual#registration-and-login)
+* [Activities](Customer User Manual#activities)
+* [Facilities](Customer User Manual#facilities)
+* [Memberships](Customer User Manual#memberships)
+* [Payments](Customer User Manual#payments)
+* [User Details](Customer User Manual#user-details)
+
 ## Registration and Login
 
 Users with EDGY GYM accounts can login at [https://the-edgy.herokuapp.com/user/login](https://the-edgy.herokuapp.com/user/login), while new customers can create an account by clicking on "Register" and entering their account preferences and details.
