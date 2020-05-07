@@ -28,8 +28,8 @@
 
 ## Manuals
 
-* [Customer user manual](Customer User Manual)
-* [Employee user manual](Employee User Manual)
+* [Customer user guide](Customer User Manual)
+* [Employee user guide](Employee User Manual)
 * [Developer manual]()
 
 ## Reflection
