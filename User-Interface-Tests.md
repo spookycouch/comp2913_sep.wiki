@@ -105,7 +105,7 @@ Feedback:
 * Header may be too large on a small display, taking up much of the height of the display
 
 ### 08/05/20 All Pages - footer
-* footer large display 
+#### footer large display 
 ![footer_full](uploads/3a582b409632726778d91fca70dced5a/footer_full.PNG)
 
 * footer medium display
