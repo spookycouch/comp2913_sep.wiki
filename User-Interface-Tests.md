@@ -115,7 +115,8 @@ Feedback:
 * No way to edit the data in the activities and facilities, including images 
 
 Action Taken:
-
+* 3b3cd799c37e313b32400d7c3ab8319f42cd262c Allow existing activities and facilities to be edited / deleted
+and make uploading images an optional field
 
 
 
