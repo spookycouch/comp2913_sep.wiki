@@ -82,3 +82,6 @@ Feedback:
 
 Action taken:
 * issue #27 opened regarding "Register" buttons on Home and Login pages
+
+
+### 08/05/20 
