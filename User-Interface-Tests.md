@@ -120,6 +120,23 @@ Feedback:
 * No responsive issues, page adapts perfectly
 
 
+### 08/05/20 All Pages - Modal
+#### Modal large display
+![modal_full](uploads/10b48d9f8b0ec6a19b7a08b7cbe6f8ee/modal_full.PNG)
+
+#### Modal medium display
+![modal_med](uploads/1ff57a4beba4935e01235bbe8d3d3b8f/modal_med.PNG)
+
+#### Modal small display
+![modal_small](uploads/4da64a2ff42ff714b9dd879b2f433647/modal_small.PNG)
+
+Feedback:
+* Modal kept in the centre of the page on all display sizes and is never pushed off the page
+* Modal uses collapsing content to stack under each other to make use of the smaller screen
+* Modal correctly adapts to all screen sizes
+
+
+
 ### 08/05/20 Registration and Login
 #### Registation and login large display
 ![login_full](uploads/df155a7a3e97d5cbdd66dc3ec2ce4c99/login_full.PNG)
