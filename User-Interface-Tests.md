@@ -102,6 +102,23 @@ Action Taken:
 in cash payment history
 
 
+### 09/04/20 Admin create new Activity / facility
+Steps taken from Admin overview page
+1. Click on "Configure Activities" / "Configure Facilities"
+2. Fill out the fields
+3. Click "Add"
+
+Feedback:
+* Straightforward navigation to add new facilities and activities 
+* Both forms require the input of an image(s), even when these are not necessarily  required 
+* Easy to fill out forms and submit 
+* No way to edit the data in the activities and facilities, including images 
+
+Action Taken:
+
+
+
+
 ## adaptability testing 
 With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed for
 adaptable (responsive) design for UI Design Pattern vi) Responsive design for the web
