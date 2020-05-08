@@ -135,3 +135,21 @@ Feedback:
 * Registration page moved to button on login on smaller screens, allowing login to span the full width
 * Could possibly be hard for someone to find the registration page on medium and small displays,
 as it is accessible just through a small button under login
+
+### 08/05/20 Payment Page
+#### Payment page large display
+![payment_full](uploads/b05e3dc392a57d95ef65165d1310db82/payment_full.PNG)
+
+#### Payment page medium display
+![payment_med](uploads/7376e5f2929a836c9dbfe4842456e17b/payment_med.PNG)
+
+#### Payment page small display
+![payment_small](uploads/7980140b807d6b05c14a4ec07f8003ea/payment_small.PNG)
+
+Feedback:
+* Good use of collapsing containers to stack content instead of compressing it
+* Style kept on all display sizes 
+* All text is easily readable 
+* Stacking order details under order options on smaller displays means users always have to 
+scroll down to see it which may become cumbersome 
+* Cancel order button all the way at the bottom of the page, which involves scrolling, on smaller displays
