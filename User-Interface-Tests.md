@@ -62,6 +62,7 @@ Feedback:
 
 Action taken:
 *  47e67d8671b5791a47a99ed46a83e588d255ebe8 upcoming activity filter added to make search easier
+*  728602f28b47198e05dcbf66f41de41e6ddf3295 members can skip payment page completely
 
 
 ### 09/04/20 Registration and login
