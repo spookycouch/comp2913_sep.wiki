@@ -85,4 +85,8 @@ Action taken:
 * issue #27 opened regarding "Register" buttons on Home and Login pages
 
 
-### 08/05/20 
+## adaptability testing 
+With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed for
+adaptable (responsive) design for UI Design Pattern vi) Responsive design for the web
+
+### 08/05/20 Home Page
