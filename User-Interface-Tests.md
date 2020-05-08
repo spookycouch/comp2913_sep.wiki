@@ -170,3 +170,19 @@ Feedback:
 * Stacking order details under order options on smaller displays means users always have to 
 scroll down to see it which may become cumbersome 
 * Cancel order button all the way at the bottom of the page, which involves scrolling, on smaller displays
+
+### 08/05/20 Account Page
+#### Account page large display
+![account_full](uploads/0c69d062348259c184f7c35b5ae442c7/account_full.PNG)
+
+#### Account page medium display
+![account_med](uploads/0ba33dd13d469f4381c7876f9b37a293/account_med.PNG)
+
+#### Account page small display
+![account_small](uploads/3dd6efa2aba828cdf6b1c5e63843d781/account_small.PNG)
+
+Feedback:
+* Good use of 'cards' to stack content vertically on smaller display sizes
+* Stacking cards allows the content within the cards to remain the same
+* Good use of collapsing side navigation bar on smaller display sizes which can be opened or closed when needed
+* Spacing remains the same on all display sizes
