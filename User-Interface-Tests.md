@@ -89,4 +89,5 @@ Action taken:
 With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed for
 adaptable (responsive) design for UI Design Pattern vi) Responsive design for the web
 
-### 08/05/20 Home Page
+### 08/05/20 All Pages
+# header 
