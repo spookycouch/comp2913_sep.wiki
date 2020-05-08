@@ -119,3 +119,19 @@ Feedback:
 * Makes good use of stacking elements to position relative to screen size
 * No responsive issues, page adapts perfectly
 
+
+### 08/05/20 Registration and Login
+#### Registation and login large display
+![login_full](uploads/df155a7a3e97d5cbdd66dc3ec2ce4c99/login_full.PNG)
+
+#### Registration and login medium display
+![login_med](uploads/71c7888751ce3f517c44b8a3a7e1c4e9/login_med.PNG)
+
+#### Registration and login small display
+![login_small](uploads/ee4999664f913ff188c07d875179fdc7/login_small.PNG)
+
+Feedback:
+* Makes good use of collapsing containers to hide / show containers on different size screens
+* Registration page moved to button on login on smaller screens, allowing login to span the full width
+* Could possibly be hard for someone to find the registration page on medium and small displays,
+as it is accessible just through a small button under login
