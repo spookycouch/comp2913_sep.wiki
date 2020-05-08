@@ -1,5 +1,11 @@
 # User Interface Tests
 
+
+## Content
+### Design Patterns
+### Visual Design
+
+
 ## Design Patterns
 With reference to lectures 5 and 9 of Tom Kelly's UI lectures, the website was observed
 for UI patterns to justify a good User Experience (UX).
