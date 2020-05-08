@@ -85,6 +85,21 @@ Feedback:
 Action taken:
 * issue #27 opened regarding "Register" buttons on Home and Login pages
 
+### 09/04/20 Employee Cash Payment
+Steps taken from Employee Overview Page 
+1. Click on "new cash payment"
+2. Fill out the fields
+3. Click "confirm"
+4. Redirects to cash payment receipt
+
+Feedback: 
+* Redirecting to receipt after payment may be annoying if they don't need it (customer doesn't want it)
+* Straightforward navigation to cash payment page
+* Easy to fill our form and submit
+
+Action Taken:
+
+
 
 ## adaptability testing 
 With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed for
