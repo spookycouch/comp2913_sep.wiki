@@ -98,7 +98,8 @@ Feedback:
 * Easy to fill our form and submit
 
 Action Taken:
-
+* 43e19113feb7a07559d7c18ad4134158b5c819f8 Button to show receipt after payment made and all receipt permanently available 
+in cash payment history
 
 
 ## adaptability testing 
