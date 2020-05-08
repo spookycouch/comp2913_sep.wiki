@@ -45,12 +45,20 @@ Steps taken from Home page:
 5.  repeat steps 3 and 4 until a kickboxing session is found
 6.  click "Book" on the kickboxing entry
 7.  click "Proceed to Payment" on the pop-up
+8.  click activity on payment page to select it
+9.  if a card exists skip to step 12
+10. click add new payment method
+11. enter card details
+12. click card on payment page to select it
+13. click "pay now" on order total
+14. click "confirm payment" on the pop-up
 
 Feedback:
 *  straightforward navigation between pages
 *  good use of colour for grouping items
 *  adequate feedback when hovering cursor over buttons
 *  searching for kickboxing session using the timetable is cumbersome
+*  too many steps when selecting activity and card on payment page
 
 Action taken:
 *  47e67d8671b5791a47a99ed46a83e588d255ebe8 upcoming activity filter added to make search easier
