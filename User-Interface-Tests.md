@@ -89,7 +89,7 @@ Action taken:
 With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed for
 adaptable (responsive) design for UI Design Pattern vi) Responsive design for the web
 
-### 08/05/20 All Pages
+### 08/05/20 All Pages - header
 * header large display
 ![header_full](uploads/03b3151577c10a36c4c0431572a07070/header_full.PNG)
 
@@ -103,4 +103,17 @@ Feedback:
 * Good consistent spacing between elements, making use of a collapsable menu
 * Header is responsive to all size screens, with no interfering elements
 * Header may be too large on a small display, taking up much of the height of the display
+
+### 08/05/20 All Pages - footer
+* footer large display 
+![footer_full](uploads/3a582b409632726778d91fca70dced5a/footer_full.PNG)
+
+* footer medium display
+![footer_mid](uploads/f2bb421ef2d6a33b312cb4eebbf47e8a/footer_mid.PNG)
+
+* footer small display
+![footer_small](uploads/368b1817d57d4764db4bc7252166b594/footer_small.PNG)
+
+Feedback:
+*
 
