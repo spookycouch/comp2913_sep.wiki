@@ -90,4 +90,6 @@ With reference to lecture 3 of Tom Kelly's UI lectures, the website was observed
 adaptable (responsive) design for UI Design Pattern vi) Responsive design for the web
 
 ### 08/05/20 All Pages
-# header 
+* header 
+
+![header_full](uploads/03b3151577c10a36c4c0431572a07070/header_full.PNG)
