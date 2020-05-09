@@ -26,6 +26,5 @@ We focus on the **routes/** folder containing the following routers:
 This router contains data endpoints to support frontend (forms, dropdowns etc).
 
 
-## Ajax
-
+now i gotta eat smth yeet
 
