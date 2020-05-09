@@ -20,3 +20,8 @@ curl --header "Content-Type: application/json" \
   --data '{"name":"John","surname":"Banana","email":"hopethistestworks@gmail.com","birth":"2000-01-01","phone":"123456789","address_1":"Leeds","address_2":"","zipcode":"1234","city":"Leeds","password":"hellohello","confirm_password":"hellohello"}' \
   http://127.0.0.1:3000/api/register
 ```
+
+## Links to developer manuals
+* ![managerRoutes.js](../Developer Manual/managerRoutes.js)
+* ![ajax.js](../Developer Manual/ajax.js)
+* ![delete.js](../Developer Manual/delete.js)
