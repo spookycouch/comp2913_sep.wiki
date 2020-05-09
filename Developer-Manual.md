@@ -37,7 +37,7 @@ This router contains data endpoints to support frontend (forms, dropdowns etc).
 |POST|**/facility/timetable**|get timetable json from Date and Facility Id
 |POST|**/activities/timetable**|get a activities for a specific date given Date Obj
 |GET|**/report/overall/activity/:id**|get overall activity stats
-|POST**|/report/weekly/activity**|get weekly activity stats given a date interval
+|POST|**/report/weekly/activity**|get weekly activity stats given a date interval
 
 
 
