@@ -6,3 +6,8 @@
 
 ## Demonstration
 ![Demo video](uploads/8ed9b6f7fcf19b138af18f0e30932f01/sprint_3_lo_res.mp4)
+
+## Links to developer manuals
+* ![managerRoutes.js](../Developer Manual/managerRoutes.js)
+* ![ajax.js](../Developer Manual/ajax.js)
+* ![delete.js](../Developer Manual/delete.js)
