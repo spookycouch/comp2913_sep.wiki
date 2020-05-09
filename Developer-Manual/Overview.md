@@ -16,12 +16,11 @@ We examine the project structure:
 
 We focus on the **routes/** folder containing the following routers:
 - [Ajax.js](ajax.js)
-- *api.js*
-- *auth.js*
-- *delete.js*
-- *index.js*
-- *managerRoutes.js*
-- *pay.js*
-- *paymentRoutes.js*
-- *userRoutes.js*
+- [Api.js](api.js)
+- delete.js
+- index.js
+- managerRoutes.js
+- pay.js
+- paymentRoutes.js
+- userRoutes.js
 
