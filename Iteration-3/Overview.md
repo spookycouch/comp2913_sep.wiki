@@ -1,4 +1,4 @@
-# Iteration 3: Construction Phase (Booking and site management)
+# Iteration 3: Construction Phase (bookings and site management)
 
 ## Reporting
 * [Progress Tracker](Iteration-3/Progress Tracker)
