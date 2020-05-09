@@ -1,6 +1,6 @@
 ## Navigation
 We examine the project structure (folders only):
-- **node_modules/**:		
+- **node_modules/**: Locally saved NodeJS libraries 	
 - **models/**: Data models definition directory, including db interface
 - **src/**: Assets directory: less, css, js, images
 - **modules/**: Data models implementation directory
@@ -12,4 +12,21 @@ We examine the project structure (folders only):
 - **Procfile**: Heroku config file
 - **.gitignore**: git config file to ignore add folders/files to the repo
 
-The highlighted file and folder are crucial for navigation within the application.
+We focus on the **routes/** folder containing the following routers:
+- *ajax.js*
+- *api.js*
+- *auth.js*
+- *delete.js*
+- *index.js*
+- *managerRoutes.js*
+- *pay.js*
+- *paymentRoutes.js*
+- *userRoutes.js*
+
+### Ajax.js
+This router contains data endpoints to support frontend (forms, dropdowns etc).
+
+
+## Ajax
+
+
