@@ -22,6 +22,5 @@ curl --header "Content-Type: application/json" \
 ```
 
 ## Links to developer manuals
-* ![managerRoutes.js](../Developer Manual/managerRoutes.js)
-* ![ajax.js](../Developer Manual/ajax.js)
-* ![delete.js](../Developer Manual/delete.js)
+* ![api.js](../Developer Manual/api.js)
+* ![userRoutes.js](../Developer Manual/userRoutes.js)
