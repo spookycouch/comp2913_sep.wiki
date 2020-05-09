@@ -15,7 +15,7 @@ We examine the project structure:
 |**.gitignore**|git config file to avoid adding non relevant folders/files to the repo
 
 We focus on the **routes/** folder containing the following routers:
-- [/ajax.js] *ajax.js*
+- *ajax.js*
 - *api.js*
 - *auth.js*
 - *delete.js*
