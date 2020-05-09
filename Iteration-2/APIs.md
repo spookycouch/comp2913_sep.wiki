@@ -24,3 +24,6 @@ curl --header "Content-Type: application/json" \
 ## Links to developer manuals
 * ![api.js](../Developer Manual/api.js)
 * ![userRoutes.js](../Developer Manual/userRoutes.js)
+
+## Links to testing
+* ![Unit tests](Unit tests)
