@@ -14,7 +14,7 @@
 *  [Iteration 1: Inception Phase](Iteration 1/Inception Phase)
 *  [Iteration 2: Construction Phase (users and security)](Iteration 2/APIs)
 *  [Iteration 3: Construction Phase (bookings and site management)](Iteration 3/Overview)
-*  [Iteration 4: Construction Phase (payment and finalisation)](Iteration 4/Final Backlog)
+*  [Iteration 4: Construction Phase (payment and finalisation)](Iteration 4/Overview)
 
 &nbsp;
 
