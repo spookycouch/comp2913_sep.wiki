@@ -1,1 +1,5 @@
 TODO: link to the official backlog
+
+## Links to developer manuals
+* ![pay.js](../Developer Manual/pay.js)
+* ![paymentRoutes.js](../Developer Manual/paymentRoutes.js)
