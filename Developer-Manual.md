@@ -9,7 +9,7 @@ We examine the project structure:
 - **package-lock.json**: Support Node Project file
 - **package.json**: Node project file with details, dependencies, scripts
 - **Procfile**: Heroku config file
-- **.gitignore**: git config file to ignore add folders/files to the repo
+- **.gitignore**: git config file to ignore to add folders/files to the repo
 
 We focus on the **routes/** folder containing the following routers:
 - *ajax.js*
