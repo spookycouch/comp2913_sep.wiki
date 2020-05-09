@@ -14,6 +14,12 @@ We examine the project structure:
 |**Procfile**|Heroku config file
 |**.gitignore**|git config file to avoid adding non relevant folders/files to the repo
 
+## Handling routing
+
+We rely on the REST paradigm to process data between users and the server.
+
+![rest user/server approach](https://www.astera.com/wp-content/uploads/2020/01/rest.png "REST")
+
 We focus on the **routes/** folder containing the following routers:
 - [ajax.js](ajax.js)
 - [api.js](api.js)
