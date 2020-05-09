@@ -18,7 +18,7 @@ We focus on the **routes/** folder containing the following routers:
 - [Ajax.js](ajax.js)
 - [Api.js](api.js)
 - [Delete.js](delete.js)
-- index.js
+- [Index.js](index.js)
 - managerRoutes.js
 - pay.js
 - paymentRoutes.js
