@@ -15,7 +15,7 @@ We examine the project structure:
 |**.gitignore**|git config file to avoid adding non relevant folders/files to the repo
 
 We focus on the **routes/** folder containing the following routers:
-- *ajax.js*
+- [/ajax.js] *ajax.js*
 - *api.js*
 - *auth.js*
 - *delete.js*
@@ -24,20 +24,4 @@ We focus on the **routes/** folder containing the following routers:
 - *pay.js*
 - *paymentRoutes.js*
 - *userRoutes.js*
-
-### Ajax.js
-This router contains data endpoints to support frontend (forms, dropdowns etc).
-
-| Method | Route | Description |
-|:----------|:------|:-------|
-|POST|**/register/response-1**|register form check for fields in tab 1
-|POST|**/register/response-2**|register form check for fields in tab 2
-|POST|**/register/response-3**|register form check for fields in tab 3
-|POST|**/facility/timetable**|get timetable json from Date and Facility Id
-|POST|**/facility/timetable**|get timetable json from Date and Facility Id
-|POST|**/activities/timetable**|get a activities for a specific date given Date Obj
-|GET|**/report/overall/activity/:id**|get overall activity stats
-|POST|**/report/weekly/activity**|get weekly activity stats given a date interval
-
-
 
