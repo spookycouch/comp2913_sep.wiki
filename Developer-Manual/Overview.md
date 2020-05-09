@@ -15,12 +15,12 @@ We examine the project structure:
 |**.gitignore**|git config file to avoid adding non relevant folders/files to the repo
 
 We focus on the **routes/** folder containing the following routers:
-- [Ajax.js](ajax.js)
-- [Api.js](api.js)
-- [Delete.js](delete.js)
-- [Index.js](index.js)
-- managerRoutes.js
-- pay.js
-- paymentRoutes.js
-- userRoutes.js
+- [ajax.js](ajax.js)
+- [api.js](api.js)
+- [delete.js](delete.js)
+- [index.js](index.js)
+- [managerRoutes.js](managerRoutes.js)
+- [pay.js](pay.js)
+- [paymentRoutes.js](paymentRoutes.js)
+- [userRoutes])userRoutes.js)
 
