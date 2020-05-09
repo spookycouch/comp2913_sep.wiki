@@ -1,7 +1,8 @@
+# Iteration 2 - Construction Phase (users and security)
+
+## APIs
+
 <img width="500px" src="https://gitlab.com/joejeffcock/comp2913_sep/-/wikis/uploads/255e5e77db5fea0c5a0c536e4d6c8d17/3riv1y.jpg" />
-
-
-<h1>1. User</h1>
 
 <h3>Login (POST/JSON)</h3>
 
