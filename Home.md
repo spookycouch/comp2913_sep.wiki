@@ -30,7 +30,7 @@
 
 * [Customer user guide](Customer User Manual)
 * [Employee user guide](Employee User Manual)
-* [Developer manual]()
+* [Developer manual](Developer Manual/Overview)
 
 ## Reflection
 * [End-of-project reflection](Reflection)
