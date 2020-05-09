@@ -17,7 +17,7 @@ We examine the project structure:
 We focus on the **routes/** folder containing the following routers:
 - [Ajax.js](ajax.js)
 - [Api.js](api.js)
-- delete.js
+- [Delete.js](delete.js)
 - index.js
 - managerRoutes.js
 - pay.js
