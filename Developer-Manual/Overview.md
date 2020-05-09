@@ -18,7 +18,7 @@ We examine the project structure:
 
 We rely on the REST paradigm to process data between users and the server.
 
-![rest user/server approach](https://www.astera.com/wp-content/uploads/2020/01/rest.png "REST")
+<img width="500px" src="https://www.astera.com/wp-content/uploads/2020/01/rest.png" />
 
 We focus on the **routes/** folder containing the following routers:
 - [ajax.js](ajax.js)
