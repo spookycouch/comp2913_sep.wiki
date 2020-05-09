@@ -24,6 +24,12 @@ We focus on the **routes/** folder containing the following routers:
 
 ### Ajax.js
 This router contains data endpoints to support frontend (forms, dropdowns etc).
+ * [POST] /register/response-1: register form check for fields in tab #1
+ * [POST] /register/response-2: register form check for fields in tab #2
+ * [POST] /register/response-3: register form check for fields in tab #3
+ * [POST] /facility/timetable: get timetable json from Date and Facility Id
+ * [POST] /facility/timetable: get timetable json from Date and Facility Id
+ * [POST] /activities/timetable: get a activities for a specific date given Date Obj
 
 
 now i gotta eat smth yeet
