@@ -2,10 +2,8 @@ This router contains web endpoints to serve user dashboard pages and endpoints t
 
 | Method | Route | Description |
 |:----------|:------|:-------|
-|:----------|:------|:-------|
 |POST|**/login**|post login by email and password, returns a session id
 |POST|**/register**|register user with required params, returns a session id
-|POST|**/upload_facility**|create a new facility with given params
 |GET|**/account**|user dashboard page (after login)
 |GET|**/account/bookings**|user bookings page (check user bookings/cancel)
 |GET|**/account/details**|user details page (edit personal details)
