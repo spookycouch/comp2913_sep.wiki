@@ -21,10 +21,10 @@
 ![Iteration 3 demo](uploads/8ed9b6f7fcf19b138af18f0e30932f01/sprint_3_lo_res.mp4)
 ## Testing
 
-* [Unit Tests](Unit Tests)
-* [Functional Tests](Functional Tests)
+* [Unit Tests (Iteration 2)](Unit Tests)
+* [User Interface Tests (Iteration 3)](User Interface Tests)
+* [Functional Tests (Iteration 4)](Functional Tests)
 * [Non-Functional Requirements](Non-Functional Requirements Tests)
-* [User Interface Tests](User Interface Tests)
 
 ## Manuals
 
