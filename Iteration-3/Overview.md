@@ -11,3 +11,6 @@
 * ![managerRoutes.js](../Developer Manual/managerRoutes.js)
 * ![ajax.js](../Developer Manual/ajax.js)
 * ![delete.js](../Developer Manual/delete.js)
+
+## Links to testing
+* [User Interface Tests](User Interface Tests)
