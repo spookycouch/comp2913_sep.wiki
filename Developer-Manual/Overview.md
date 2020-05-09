@@ -22,5 +22,5 @@ We focus on the **routes/** folder containing the following routers:
 - [managerRoutes.js](managerRoutes.js)
 - [pay.js](pay.js)
 - [paymentRoutes.js](paymentRoutes.js)
-- [userRoutes](userRoutes.js)
+- [userRoutes.js](userRoutes.js)
 
