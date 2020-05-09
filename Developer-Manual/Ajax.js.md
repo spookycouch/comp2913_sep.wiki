@@ -1,4 +1,4 @@
-This router contains data endpoints to support frontend (forms, dropdowns etc).
+This router contains data endpoints to support frontend (forms, dropdowns, charts etc).
 
 | Method | Route | Description |
 |:----------|:------|:-------|
@@ -14,7 +14,14 @@ This router contains data endpoints to support frontend (forms, dropdowns etc).
 |GET|**/data/facility/all**|get all facilities
 |GET|**/report/overall/facility/:id**|get overall facility stats given id
 |POST|**/report/weekly/facility/:id**|get weekly facility stats given a date interval
-
+|POST|**/report/overall/sport/:id**|get overall sport stats given id
+|POST|**/report/weekly/sport/:id**|get weekly sport stats given a date interval
+|POST|**/report/usage/weekly/**|get weekly login stats given a date interval
+|POST|**/delete/image/activity**|delete an activity image given id
+|POST|**/update/payment**|get editable user payments by card and user id 
+|POST|**/get/activity**|get activity by id
+|POST|**/get/pricing**|get membership pricing by id
+|POST|**/get/card**|get payment card by id (encrypted)
 
 
 
