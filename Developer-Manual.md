@@ -1,4 +1,3 @@
-## Navigation
 We examine the project structure (folders only):
 - **node_modules/**: Locally saved NodeJS libraries 	
 - **models/**: Data models definition directory, including db interface
