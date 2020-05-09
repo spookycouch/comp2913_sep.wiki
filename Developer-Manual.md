@@ -1,4 +1,4 @@
-We examine the project structure (folders only):
+We examine the project structure:
 - **node_modules/**: Locally saved NodeJS libraries 	
 - **models/**: Data models definition directory, including db interface
 - **src/**: Assets directory: less, css, js, images
