@@ -1,4 +1,4 @@
-# Iteration 2 - Construction Phase (users and security)
+# Iteration 2: Construction Phase (users and security)
 
 ## APIs
 
