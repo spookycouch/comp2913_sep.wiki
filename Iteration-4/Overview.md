@@ -1,4 +1,4 @@
-# Iteration 4 - Construction Phase (Payment and Finalisation)
+# Iteration 4 - Construction Phase (payment and finalisation)
 ## Final Backlog
 TODO: link to the official backlog
 
