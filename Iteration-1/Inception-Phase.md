@@ -2,12 +2,15 @@
 
 A full requirements investigation was performed across the team, the findings from this process can be found below.
 
+* [Observation](Iteration 1/Observation)
 * [UML Diagrams](Iteration 1/Inception-Phase#uml-diagrams)
 * [UI Prototypes](Iteration 1/Inception-Phase#ui-prototypes)
 * [Non-Functional Requirements](Iteration 1/Inception-Phase#non-functional-requirements)
 * [Site Maps](Iteration 1/Inception-Phase#site-maps)
 * [Wire Frames](Iteration 1/Inception-Phase#wire-frames)
 
+## Observation
+Websites that offer similar services were researched as part of the requirements investigation. The findings are listed in a PDF [here](https://gitlab.com/joejeffcock/comp2913_sep/-/blob/master/doc/requirements%20investigation/observations/reading%20-%20sam%20barnes.pdf).
 
 ## UML Diagrams
 
