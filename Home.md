@@ -19,8 +19,6 @@
 *  [Iteration 3: Construction Phase (bookings and site management)](Iteration 3/Overview)
 *  [Iteration 4: Construction Phase (payment and finalisation)](Iteration 4/Overview)
 
-&nbsp;
-
 ![Iteration 3 demo](uploads/8ed9b6f7fcf19b138af18f0e30932f01/sprint_3_lo_res.mp4)
 ![Final product demonstration](uploads/954fdc9513c1443b9c2ceea6e5800517/sprint_4_0.mp4)
 ![Web app update](uploads/801e81af0cc70fdfa4682e2ef224f5cf/sprint_4_1.mp4)
