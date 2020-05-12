@@ -1,3 +1,6 @@
+## Deployed!
+* The Edgy Gym website was fully deployed at https://the-edgy.herokuapp.com/
+
 ## The Team
 *  [Belbin Team Roles](Belbin Team Roles)
 
