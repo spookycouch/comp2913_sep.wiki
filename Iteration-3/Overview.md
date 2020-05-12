@@ -1,7 +1,7 @@
 # Iteration 3: Construction Phase (bookings and site management)
 
 ## Reporting
-* [Progress Tracker](Iteration-3/Progress Tracker)
+* [Progress Tracker (unofficial)](Iteration-3/Progress Tracker)
 * [PDF report](https://gitlab.com/joejeffcock/comp2913_sep/-/blob/master/doc/sprint_3_report/report.pdf)
 
 ## Demonstration
