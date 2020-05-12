@@ -13,3 +13,7 @@ During registration the data provided by the user (Name, Surname, email, passwor
 *  Phone must be a sequence of numeric characters.
 *  Address, zipcode and city must be provided.
 *  Password1, and Password2 must be at least 6 characters long, and must be equal in order to register.
+
+##  Security
+
+For security reasons passwords are stored combined with the "salt" generated on user registration and added to the password string before encryption and encrypted with MD5. This allows password hashes to be different even if passwords are the same.
