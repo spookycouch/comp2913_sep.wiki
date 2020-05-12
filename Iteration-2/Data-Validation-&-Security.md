@@ -16,4 +16,4 @@ During registration the data provided by the user (Name, Surname, email, passwor
 
 ##  Security
 
-For security reasons passwords are stored combined with the "salt" generated on user registration and added to the password string before encryption and encrypted with MD5. This allows password hashes to be different even if passwords are the same.
+For security reasons passwords are stored combined with the "salt"(sequence of random characters generated on user registration and added to the password string before encryption) and encrypted with MD5. This allows password hashes to be different even if passwords are the same.
