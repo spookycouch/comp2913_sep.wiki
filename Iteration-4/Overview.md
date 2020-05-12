@@ -13,8 +13,7 @@
 ## Final Backlog
 * [Download spreadsheet](https://gitlab.com/joejeffcock/comp2913_sep/-/blob/master/doc/project_backlog/backlog_sports.xlsx)
 
-## Demonstration
-TODO: video
+## Video Demonstrations
 * ![Final product demonstration](uploads/954fdc9513c1443b9c2ceea6e5800517/sprint_4_0.mp4)
 * ![Web app update](uploads/801e81af0cc70fdfa4682e2ef224f5cf/sprint_4_1.mp4)
 
