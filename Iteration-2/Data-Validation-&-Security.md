@@ -1,6 +1,6 @@
 <img src="https://www.shitpostbot.com/resize/585/400?img=%2Fimg%2Fsourceimages%2Fguess-ill-die-5845d8789c1c2.jpeg"/>
 
-##Data validation
+##  Data validation
 
 During registration the data provided by the user (Name, Surname, email, passwords, e.t.c) is validated on the server side, to not be empty and/or be filled appropriately:
 
