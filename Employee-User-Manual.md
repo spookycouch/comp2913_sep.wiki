@@ -1,4 +1,4 @@
-# EDGY GYM Customer Guide
+# EDGY GYM Employee Guide
 
 ### Employees:
 * [Cash Payment](Employee User Manual#cash-payment)
