@@ -9,6 +9,7 @@
 | 6 | P | P | P | A | P | A | Georgy: probably evacuating the UK |
 | 7 | P | P | P | A | P | A | - |
 | 8 | P | P | A | A | P | A | - |
+| 9 | P | P | P | A | P | A | - |
 
 
 Meeting 0: Week 1, 3/2/20, 1700-1900hrs
@@ -55,3 +56,8 @@ Meeting 8: Week 12, 21/04/20, 1500-1600
 * Discord voice chat
 * Plans to finish payments
 * Discussed final report
+
+Meeting 9: Week 14, 05/05/20, 1500-1700
+* End of development
+* Plans to complete the wiki
+* Discussion on reflection
